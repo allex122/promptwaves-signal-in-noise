@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "generated_utc": "2026-12-09T18:41:58.505565+00:00",
+    "dataset": "stand-in mock (50 synthetic companies, organiser schema)",
+    "pipeline": "deterministic rules-based, no LLM",
+    "horizon": "5 days",
+    "base_rate": 0.45
+  },
+  "portfolio": {
+    "positions": [
+      {
+        "company_id": "NSE-028",
+        "sector": "Auto Components",
+        "weight": 0.08,
+        "p_outperform": 0.7127,
+        "reason": "quarter-Kelly on P=0.71 (edge +0.21)"
+      },
+      {
+        "company_id": "NSE-044",
+        "sector": "Auto Components",
+        "weight": 0.08,
+        "p_outperform": 0.6819,
+        "reason": "quarter-Kelly on P=0.68 (edge +0.18)"
+      },
+      {
+        "company_id": "NSE-002",
+        "sector": "IT Services",
+        "weight": 0.08,
+        "p_outperform": 0.6691,
+        "reason": "quarter-Kelly on P=0.67 (edge +0.17)"
+      },
+      {
+        "company_id": "NSE-046",
+        "sector": "Chemicals",
+        "weight": 0.08,
+        "p_outperform": 0.6686,
+        "reason": "quarter-Kelly on P=0.67 (edge +0.17)"
+      },
+      {
+        "company_id": "NSE-035",
+        "sector": "Banking",
+        "weight": 0.08,
+        "p_outperform": 0.6679,
+        "reason": "quarter-Kelly on P=0.67 (edge +0.17)"
+      },
+      {
+        "company_id": "NSE-014",
+        "sector": "Chemicals",
+        "weight": 0.08,
+        "p_outperform": 0.6674,
+        "reason": "quarter-Kelly on P=0.67 (edge +0.17)"
+      },
+      {
+        "company_id": "NSE-010",
+        "sector": "IT Services",
+        "weight": 0.08,
+        "p_outperform": 0.6599,
+        "reason": "quarter-Kelly on P=0.66 (edge +0.16)"
+      },
+      {
+        "company_id": "NSE-008",
+        "sector": "Textiles",
+        "weight": 0.0767,
+        "p_outperform": 0.6534,
+        "reason": "quarter-Kelly on P=0.65 (edge +0.15)"
+      },
+      {
+        "company_id": "NSE-005",
+        "sector": "FMCG",
+        "weight": 0.0758,
+        "p_outperform": 0.6517,
+        "reason": "quarter-Kelly on P=0.65 (edge +0.15)"
+      },
+      {
+        "company_id": "NSE-025",
+        "sector": "Pharmaceuticals",
+        "weight": 0.0729,
+        "p_outperform": 0.6458,
+        "reason": "quarter-Kelly on P=0.65 (edge +0.15)"
+      },
+      {
+        "company_id": "NSE-026",
+        "sector": "IT Services",
+        "weight": 0.0709,
+        "p_outperform": 0.6418,
+        "reason": "quarter-Kelly on P=0.64 (edge +0.14)"
+      },
+      {
+        "company_id": "NSE-031",
+        "sector": "Capital Goods",
+        "weight": 0.0437,
+        "p_outperform": 0.6361,
+        "reason": "quarter-Kelly on P=0.64 (edge +0.14)"
+      }
+    ],
+    "cash": 0.1,
+    "invested": 0.9,
+    "expected_edge": 0.1645,
+    "rules": {
+      "sizing": "quarter-Kelly (0.25 x (2p-1))",
+      "max_per_name": 0.08,
+      "max_per_sector": 0.25,
+      "min_cash": 0.1,
+      "max_drawdown_guard": 0.15
+    },
+    "risk_notes": [
+      "Companies with high-severity manipulation flags are excluded.",
+      "Max single-name exposure 8% is below the 15% drawdown guard, so no single name can breach the guard alone.",
+      "Paper portfolio on stand-in data \u2014 not investment advice, no real money."
+    ]
+  }
+}

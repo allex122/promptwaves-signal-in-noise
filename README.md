@@ -41,6 +41,31 @@ claim that lacks a valid citation.
 builds 50 synthetic companies in the identical schema so the pipeline runs
 before the real dataset arrives — swap the file, zero code changes.
 
+## Pipeline (implemented — deterministic, no LLM)
+
+`app/pipeline.py` implements all five agents as rules, so the desk runs
+end-to-end with zero LLM calls. The LLM adapter in `app/llm.py` is a stub
+seam (same JSON schemas) for later — FableAI POST is blocked from shells,
+so the deterministic agents ARE the working implementation.
+
+- **Bull / Bear** — build cited claims from trusted documents' figures only.
+- **Fact-checker / manipulation guard** — verifies every number against its
+  cited doc; quarantines docs with trust < 0.5 (DOC-0151, the planted
+  anonymous "insider tip", is quarantined and never cited) and same-date
+  filings whose figures don't reconcile.
+- **Moderator** — P(outperform, 5 days) from base rate 0.45, moved only by
+  cited evidence, clamped to 0.05–0.95.
+- **Portfolio** — quarter-Kelly, 8% per-name cap, 25% per-sector cap,
+  10% cash, 15% drawdown guard; manipulation-flagged names excluded.
+- **Shock** — `POST /shock` classifies a shock doc as real / fake /
+  poisoned and re-runs only the affected company.
+
+```bash
+python -m app.run_all            # 50 companies -> data/outputs/forecasts.json + portfolio.json
+python -m app.build_dashboard    # render docs/index.html from computed outputs
+python -m tests.test_pipeline    # 23 checks: quarantine, bounds, caps, API, shock
+```
+
 ## Run
 
 ```bash

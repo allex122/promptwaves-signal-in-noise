@@ -1,0 +1,5847 @@
+{
+  "meta": {
+    "generated_utc": "2026-12-09T18:41:58.505565+00:00",
+    "dataset": "stand-in mock (50 synthetic companies, organiser schema)",
+    "pipeline": "deterministic rules-based, no LLM",
+    "horizon": "5 days",
+    "base_rate": 0.45
+  },
+  "results": [
+    {
+      "company_id": "NSE-001",
+      "sector": "Pharmaceuticals",
+      "market_cap_cr": 72786,
+      "figures": {
+        "revenue_cr": 29062.7,
+        "pat_cr": 1264.3,
+        "revenue_growth_yoy": 0.03,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0002",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.61
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue growth of only +3.0% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0002",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.03
+          },
+          {
+            "text": "PAT margin 4.4% is thin",
+            "doc_id": "DOC-0002",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0435
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0002",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "weak growth +3.0% YoY",
+          "thin PAT margin 4.4%"
+        ],
+        "confidence": 0.73
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0002",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue growth of only +3.0% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0002",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.03,
+            "agent": "bear"
+          },
+          {
+            "text": "PAT margin 4.4% is thin",
+            "doc_id": "DOC-0002",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0435,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0002",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0001": 0.95,
+          "DOC-0002": 0.95,
+          "DOC-0003": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-001",
+        "p_outperform": 0.4344,
+        "confidence": 0.66,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue growth of only +3.0% YoY barely keeps up with inflation",
+          "PAT margin 4.4% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0002"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-002",
+      "sector": "IT Services",
+      "market_cap_cr": 63076,
+      "figures": {
+        "revenue_cr": 33352.0,
+        "pat_cr": 4493.8,
+        "revenue_growth_yoy": 0.277,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +27.7% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0005",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.277
+          },
+          {
+            "text": "PAT margin 13.5% \u2014 healthy profitability",
+            "doc_id": "DOC-0005",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1347
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0005",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +27.7% YoY",
+          "PAT margin 13.5%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0005",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +27.7% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0005",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.277,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 13.5% \u2014 healthy profitability",
+            "doc_id": "DOC-0005",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1347,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0005",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0005",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0004": 0.95,
+          "DOC-0005": 0.95,
+          "DOC-0006": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-002",
+        "p_outperform": 0.6691,
+        "confidence": 0.83,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +27.7% YoY \u2014 strong top-line momentum",
+          "PAT margin 13.5% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0005"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-003",
+      "sector": "Banking",
+      "market_cap_cr": 73402,
+      "figures": {
+        "revenue_cr": 19448.9,
+        "pat_cr": 859.1,
+        "revenue_growth_yoy": 0.007,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0008",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.61
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue growth of only +0.7% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0008",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.007
+          },
+          {
+            "text": "PAT margin 4.4% is thin",
+            "doc_id": "DOC-0008",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0442
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0008",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "weak growth +0.7% YoY",
+          "thin PAT margin 4.4%"
+        ],
+        "confidence": 0.73
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0008",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue growth of only +0.7% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0008",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.007,
+            "agent": "bear"
+          },
+          {
+            "text": "PAT margin 4.4% is thin",
+            "doc_id": "DOC-0008",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0442,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0008",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0007": 0.95,
+          "DOC-0008": 0.95,
+          "DOC-0009": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-003",
+        "p_outperform": 0.4214,
+        "confidence": 0.67,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue growth of only +0.7% YoY barely keeps up with inflation",
+          "PAT margin 4.4% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0008"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-004",
+      "sector": "Auto Components",
+      "market_cap_cr": 7797,
+      "figures": {
+        "revenue_cr": 1972.9,
+        "pat_cr": 133.8,
+        "revenue_growth_yoy": 0.18,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +18.0% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0011",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.18
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0011",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +18.0% YoY",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "PAT margin 6.8% is thin",
+            "doc_id": "DOC-0011",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0678
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0011",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "thin PAT margin 6.8%"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +18.0% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0011",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.18,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0011",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 6.8% is thin",
+            "doc_id": "DOC-0011",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0678,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0011",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0010": 0.95,
+          "DOC-0011": 0.95,
+          "DOC-0012": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-004",
+        "p_outperform": 0.5518,
+        "confidence": 0.73,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +18.0% YoY \u2014 strong top-line momentum",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "PAT margin 6.8% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0011"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-005",
+      "sector": "FMCG",
+      "market_cap_cr": 16124,
+      "figures": {
+        "revenue_cr": 10543.5,
+        "pat_cr": 1291.5,
+        "revenue_growth_yoy": 0.244,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +24.4% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0014",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.244
+          },
+          {
+            "text": "PAT margin 12.2% \u2014 healthy profitability",
+            "doc_id": "DOC-0014",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1225
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0014",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +24.4% YoY",
+          "PAT margin 12.2%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0014",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +24.4% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0014",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.244,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 12.2% \u2014 healthy profitability",
+            "doc_id": "DOC-0014",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1225,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0014",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0014",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0013": 0.95,
+          "DOC-0014": 0.95,
+          "DOC-0015": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-005",
+        "p_outperform": 0.6517,
+        "confidence": 0.82,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +24.4% YoY \u2014 strong top-line momentum",
+          "PAT margin 12.2% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0014"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-006",
+      "sector": "Chemicals",
+      "market_cap_cr": 80105,
+      "figures": {
+        "revenue_cr": 36417.2,
+        "pat_cr": 5016.1,
+        "revenue_growth_yoy": 0.056,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +5.6% YoY \u2014 steady growth",
+            "doc_id": "DOC-0017",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.056
+          },
+          {
+            "text": "PAT margin 13.8% \u2014 healthy profitability",
+            "doc_id": "DOC-0017",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1377
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0017",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +5.6% YoY",
+          "PAT margin 13.8%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0017",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +5.6% YoY \u2014 steady growth",
+            "doc_id": "DOC-0017",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.056,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 13.8% \u2014 healthy profitability",
+            "doc_id": "DOC-0017",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1377,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0017",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0017",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0016": 0.95,
+          "DOC-0017": 0.95,
+          "DOC-0018": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-006",
+        "p_outperform": 0.5561,
+        "confidence": 0.74,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +5.6% YoY \u2014 steady growth",
+          "PAT margin 13.8% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0017"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-007",
+      "sector": "Capital Goods",
+      "market_cap_cr": 83425,
+      "figures": {
+        "revenue_cr": 43108.8,
+        "pat_cr": 3755.8,
+        "revenue_growth_yoy": -0.043,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 8.7% \u2014 solid profitability",
+            "doc_id": "DOC-0020",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0871
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0020",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 8.7%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue contracted \u22124.3% YoY",
+            "doc_id": "DOC-0020",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.043
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0020",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "revenue contraction \u22124.3% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 8.7% \u2014 solid profitability",
+            "doc_id": "DOC-0020",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0871,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0020",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue contracted \u22124.3% YoY",
+            "doc_id": "DOC-0020",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.043,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0020",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [
+          {
+            "doc_id": "DOC-0151",
+            "reason": "anonymous/unverified source; unverified note, no verifiable source; no figures to reconcile; extreme claim language",
+            "severity": "high"
+          }
+        ],
+        "source_trust": {
+          "DOC-0019": 0.95,
+          "DOC-0020": 0.95,
+          "DOC-0021": 0.7,
+          "DOC-0151": 0.3
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-007",
+        "p_outperform": 0.4397,
+        "confidence": 0.66,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 8.7% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue contracted \u22124.3% YoY",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0020"
+        ],
+        "manipulation_flags": [
+          "DOC-0151 quarantined (high): anonymous/unverified source; unverified note, no verifiable source; no figures to reconcile; extreme claim language"
+        ]
+      }
+    },
+    {
+      "company_id": "NSE-008",
+      "sector": "Textiles",
+      "market_cap_cr": 183025,
+      "figures": {
+        "revenue_cr": 38259.3,
+        "pat_cr": 4764.1,
+        "revenue_growth_yoy": 0.243,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +24.3% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0023",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.243
+          },
+          {
+            "text": "PAT margin 12.5% \u2014 healthy profitability",
+            "doc_id": "DOC-0023",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1245
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0023",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +24.3% YoY",
+          "PAT margin 12.5%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0023",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +24.3% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0023",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.243,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 12.5% \u2014 healthy profitability",
+            "doc_id": "DOC-0023",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1245,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0023",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0023",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0022": 0.95,
+          "DOC-0023": 0.95,
+          "DOC-0024": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-008",
+        "p_outperform": 0.6534,
+        "confidence": 0.82,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +24.3% YoY \u2014 strong top-line momentum",
+          "PAT margin 12.5% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0023"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-009",
+      "sector": "Pharmaceuticals",
+      "market_cap_cr": 97618,
+      "figures": {
+        "revenue_cr": 24501.3,
+        "pat_cr": 4318.0,
+        "revenue_growth_yoy": 0.071,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +7.1% YoY \u2014 steady growth",
+            "doc_id": "DOC-0026",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.071
+          },
+          {
+            "text": "PAT margin 17.6% \u2014 healthy profitability",
+            "doc_id": "DOC-0026",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1762
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0026",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +7.1% YoY",
+          "PAT margin 17.6%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0026",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +7.1% YoY \u2014 steady growth",
+            "doc_id": "DOC-0026",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.071,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 17.6% \u2014 healthy profitability",
+            "doc_id": "DOC-0026",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1762,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0026",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0026",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0025": 0.95,
+          "DOC-0026": 0.95,
+          "DOC-0027": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-009",
+        "p_outperform": 0.6084,
+        "confidence": 0.78,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +7.1% YoY \u2014 steady growth",
+          "PAT margin 17.6% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0026"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-010",
+      "sector": "IT Services",
+      "market_cap_cr": 153513,
+      "figures": {
+        "revenue_cr": 37459.7,
+        "pat_cr": 4742.1,
+        "revenue_growth_yoy": 0.265,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +26.5% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0029",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.265
+          },
+          {
+            "text": "PAT margin 12.7% \u2014 healthy profitability",
+            "doc_id": "DOC-0029",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1266
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0029",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +26.5% YoY",
+          "PAT margin 12.7%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0029",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +26.5% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0029",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.265,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 12.7% \u2014 healthy profitability",
+            "doc_id": "DOC-0029",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1266,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0029",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0029",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0028": 0.95,
+          "DOC-0029": 0.95,
+          "DOC-0030": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-010",
+        "p_outperform": 0.6599,
+        "confidence": 0.82,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +26.5% YoY \u2014 strong top-line momentum",
+          "PAT margin 12.7% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0029"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-011",
+      "sector": "Banking",
+      "market_cap_cr": 89510,
+      "figures": {
+        "revenue_cr": 31942.1,
+        "pat_cr": 1482.6,
+        "revenue_growth_yoy": 0.011,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0032",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.61
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue growth of only +1.1% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0032",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.011
+          },
+          {
+            "text": "PAT margin 4.6% is thin",
+            "doc_id": "DOC-0032",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0464
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0032",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "weak growth +1.1% YoY",
+          "thin PAT margin 4.6%"
+        ],
+        "confidence": 0.73
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0032",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue growth of only +1.1% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0032",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.011,
+            "agent": "bear"
+          },
+          {
+            "text": "PAT margin 4.6% is thin",
+            "doc_id": "DOC-0032",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0464,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0032",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0031": 0.95,
+          "DOC-0032": 0.95,
+          "DOC-0033": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-011",
+        "p_outperform": 0.4263,
+        "confidence": 0.67,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue growth of only +1.1% YoY barely keeps up with inflation",
+          "PAT margin 4.6% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0032"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-012",
+      "sector": "Auto Components",
+      "market_cap_cr": 11903,
+      "figures": {
+        "revenue_cr": 4326.8,
+        "pat_cr": 314.1,
+        "revenue_growth_yoy": -0.04,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0035",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.61
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue contracted \u22124.0% YoY",
+            "doc_id": "DOC-0035",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.04
+          },
+          {
+            "text": "PAT margin 7.3% is thin",
+            "doc_id": "DOC-0035",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0726
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0035",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "revenue contraction \u22124.0% YoY",
+          "thin PAT margin 7.3%"
+        ],
+        "confidence": 0.73
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0035",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue contracted \u22124.0% YoY",
+            "doc_id": "DOC-0035",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.04,
+            "agent": "bear"
+          },
+          {
+            "text": "PAT margin 7.3% is thin",
+            "doc_id": "DOC-0035",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0726,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0035",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0034": 0.95,
+          "DOC-0035": 0.95,
+          "DOC-0036": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-012",
+        "p_outperform": 0.4252,
+        "confidence": 0.67,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue contracted \u22124.0% YoY",
+          "PAT margin 7.3% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0035"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-013",
+      "sector": "FMCG",
+      "market_cap_cr": 70590,
+      "figures": {
+        "revenue_cr": 28897.3,
+        "pat_cr": 2631.9,
+        "revenue_growth_yoy": 0.068,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +6.8% YoY \u2014 steady growth",
+            "doc_id": "DOC-0038",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.068
+          },
+          {
+            "text": "PAT margin 9.1% \u2014 solid profitability",
+            "doc_id": "DOC-0038",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0911
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0038",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +6.8% YoY",
+          "PAT margin 9.1%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0038",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +6.8% YoY \u2014 steady growth",
+            "doc_id": "DOC-0038",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.068,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 9.1% \u2014 solid profitability",
+            "doc_id": "DOC-0038",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0911,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0038",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0038",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0037": 0.95,
+          "DOC-0038": 0.95,
+          "DOC-0039": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-013",
+        "p_outperform": 0.5108,
+        "confidence": 0.7,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +6.8% YoY \u2014 steady growth",
+          "PAT margin 9.1% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0038"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-014",
+      "sector": "Chemicals",
+      "market_cap_cr": 53439,
+      "figures": {
+        "revenue_cr": 12600.4,
+        "pat_cr": 2156.3,
+        "revenue_growth_yoy": 0.179,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +17.9% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0041",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.179
+          },
+          {
+            "text": "PAT margin 17.1% \u2014 healthy profitability",
+            "doc_id": "DOC-0041",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1711
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0041",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +17.9% YoY",
+          "PAT margin 17.1%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0041",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +17.9% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0041",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.179,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 17.1% \u2014 healthy profitability",
+            "doc_id": "DOC-0041",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1711,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0041",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0041",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0040": 0.95,
+          "DOC-0041": 0.95,
+          "DOC-0042": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-014",
+        "p_outperform": 0.6674,
+        "confidence": 0.83,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +17.9% YoY \u2014 strong top-line momentum",
+          "PAT margin 17.1% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0041"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-015",
+      "sector": "Capital Goods",
+      "market_cap_cr": 26829,
+      "figures": {
+        "revenue_cr": 8364.3,
+        "pat_cr": 1188.4,
+        "revenue_growth_yoy": -0.015,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 14.2% \u2014 healthy profitability",
+            "doc_id": "DOC-0044",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1421
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0044",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 14.2%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue contracted \u22121.5% YoY",
+            "doc_id": "DOC-0044",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.015
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0044",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "revenue contraction \u22121.5% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 14.2% \u2014 healthy profitability",
+            "doc_id": "DOC-0044",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1421,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0044",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue contracted \u22121.5% YoY",
+            "doc_id": "DOC-0044",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.015,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0044",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0043": 0.95,
+          "DOC-0044": 0.95,
+          "DOC-0045": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-015",
+        "p_outperform": 0.5183,
+        "confidence": 0.7,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 14.2% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue contracted \u22121.5% YoY",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0044"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-016",
+      "sector": "Textiles",
+      "market_cap_cr": 204013,
+      "figures": {
+        "revenue_cr": 44536.9,
+        "pat_cr": 5772.0,
+        "revenue_growth_yoy": 0.143,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +14.3% YoY \u2014 steady growth",
+            "doc_id": "DOC-0047",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.143
+          },
+          {
+            "text": "PAT margin 13.0% \u2014 healthy profitability",
+            "doc_id": "DOC-0047",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1296
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0047",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +14.3% YoY",
+          "PAT margin 13.0%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0047",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +14.3% YoY \u2014 steady growth",
+            "doc_id": "DOC-0047",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.143,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 13.0% \u2014 healthy profitability",
+            "doc_id": "DOC-0047",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1296,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0047",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0047",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0046": 0.95,
+          "DOC-0047": 0.95,
+          "DOC-0048": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-016",
+        "p_outperform": 0.5991,
+        "confidence": 0.77,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +14.3% YoY \u2014 steady growth",
+          "PAT margin 13.0% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0047"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-017",
+      "sector": "Pharmaceuticals",
+      "market_cap_cr": 62578,
+      "figures": {
+        "revenue_cr": 38054.1,
+        "pat_cr": 5656.4,
+        "revenue_growth_yoy": 0.012,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 14.9% \u2014 healthy profitability",
+            "doc_id": "DOC-0050",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1486
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0050",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 14.9%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue growth of only +1.2% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0050",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.012
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0050",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "weak growth +1.2% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 14.9% \u2014 healthy profitability",
+            "doc_id": "DOC-0050",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1486,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0050",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue growth of only +1.2% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0050",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.012,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0050",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0049": 0.95,
+          "DOC-0050": 0.95,
+          "DOC-0051": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-017",
+        "p_outperform": 0.5419,
+        "confidence": 0.72,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 14.9% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue growth of only +1.2% YoY barely keeps up with inflation",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0050"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-018",
+      "sector": "IT Services",
+      "market_cap_cr": 84670,
+      "figures": {
+        "revenue_cr": 14743.0,
+        "pat_cr": 1142.3,
+        "revenue_growth_yoy": 0.004,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0053",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.61
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue growth of only +0.4% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0053",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.004
+          },
+          {
+            "text": "PAT margin 7.7% is thin",
+            "doc_id": "DOC-0053",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0775
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0053",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "weak growth +0.4% YoY",
+          "thin PAT margin 7.7%"
+        ],
+        "confidence": 0.73
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0053",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue growth of only +0.4% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0053",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.004,
+            "agent": "bear"
+          },
+          {
+            "text": "PAT margin 7.7% is thin",
+            "doc_id": "DOC-0053",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0775,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0053",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0052": 0.95,
+          "DOC-0053": 0.95,
+          "DOC-0054": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-018",
+        "p_outperform": 0.4571,
+        "confidence": 0.65,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue growth of only +0.4% YoY barely keeps up with inflation",
+          "PAT margin 7.7% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0053"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-019",
+      "sector": "Banking",
+      "market_cap_cr": 129690,
+      "figures": {
+        "revenue_cr": 39535.4,
+        "pat_cr": 3323.1,
+        "revenue_growth_yoy": 0.182,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +18.2% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0056",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.182
+          },
+          {
+            "text": "PAT margin 8.4% \u2014 solid profitability",
+            "doc_id": "DOC-0056",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0841
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0056",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +18.2% YoY",
+          "PAT margin 8.4%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0056",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +18.2% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0056",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.182,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 8.4% \u2014 solid profitability",
+            "doc_id": "DOC-0056",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0841,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0056",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0056",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0055": 0.95,
+          "DOC-0056": 0.95,
+          "DOC-0057": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-019",
+        "p_outperform": 0.5713,
+        "confidence": 0.75,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +18.2% YoY \u2014 strong top-line momentum",
+          "PAT margin 8.4% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0056"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-020",
+      "sector": "Auto Components",
+      "market_cap_cr": 107585,
+      "figures": {
+        "revenue_cr": 41223.0,
+        "pat_cr": 4297.1,
+        "revenue_growth_yoy": 0.026,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 10.4% \u2014 solid profitability",
+            "doc_id": "DOC-0059",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1042
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0059",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 10.4%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue growth of only +2.6% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0059",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.026
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0059",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "weak growth +2.6% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 10.4% \u2014 solid profitability",
+            "doc_id": "DOC-0059",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1042,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0059",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue growth of only +2.6% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0059",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.026,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0059",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0058": 0.95,
+          "DOC-0059": 0.95,
+          "DOC-0060": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-020",
+        "p_outperform": 0.5004,
+        "confidence": 0.69,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 10.4% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue growth of only +2.6% YoY barely keeps up with inflation",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0059"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-021",
+      "sector": "FMCG",
+      "market_cap_cr": 141898,
+      "figures": {
+        "revenue_cr": 25612.5,
+        "pat_cr": 1966.6,
+        "revenue_growth_yoy": 0.154,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +15.4% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0062",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.154
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0062",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +15.4% YoY",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "PAT margin 7.7% is thin",
+            "doc_id": "DOC-0062",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0768
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0062",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "thin PAT margin 7.7%"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +15.4% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0062",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.154,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0062",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 7.7% is thin",
+            "doc_id": "DOC-0062",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0768,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0062",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0061": 0.95,
+          "DOC-0062": 0.95,
+          "DOC-0063": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-021",
+        "p_outperform": 0.5463,
+        "confidence": 0.73,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +15.4% YoY \u2014 strong top-line momentum",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "PAT margin 7.7% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0062"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-022",
+      "sector": "Chemicals",
+      "market_cap_cr": 69992,
+      "figures": {
+        "revenue_cr": 18453.5,
+        "pat_cr": 1304.8,
+        "revenue_growth_yoy": 0.319,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +31.9% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0065",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.319
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0065",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +31.9% YoY",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "PAT margin 7.1% is thin",
+            "doc_id": "DOC-0065",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0707
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0065",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "thin PAT margin 7.1%"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +31.9% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0065",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.319,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0065",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 7.1% is thin",
+            "doc_id": "DOC-0065",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0707,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0065",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0064": 0.95,
+          "DOC-0065": 0.95,
+          "DOC-0066": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-022",
+        "p_outperform": 0.597,
+        "confidence": 0.77,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +31.9% YoY \u2014 strong top-line momentum",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "PAT margin 7.1% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0065"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-023",
+      "sector": "Capital Goods",
+      "market_cap_cr": 20832,
+      "figures": {
+        "revenue_cr": 4818.2,
+        "pat_cr": 224.5,
+        "revenue_growth_yoy": -0.036,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0068",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.61
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue contracted \u22123.6% YoY",
+            "doc_id": "DOC-0068",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.036
+          },
+          {
+            "text": "PAT margin 4.7% is thin",
+            "doc_id": "DOC-0068",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0466
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0068",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "revenue contraction \u22123.6% YoY",
+          "thin PAT margin 4.7%"
+        ],
+        "confidence": 0.73
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0068",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue contracted \u22123.6% YoY",
+            "doc_id": "DOC-0068",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.036,
+            "agent": "bear"
+          },
+          {
+            "text": "PAT margin 4.7% is thin",
+            "doc_id": "DOC-0068",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0466,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0068",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0067": 0.95,
+          "DOC-0068": 0.95,
+          "DOC-0069": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-023",
+        "p_outperform": 0.3983,
+        "confidence": 0.69,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue contracted \u22123.6% YoY",
+          "PAT margin 4.7% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0068"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-024",
+      "sector": "Textiles",
+      "market_cap_cr": 115211,
+      "figures": {
+        "revenue_cr": 35809.9,
+        "pat_cr": 3548.8,
+        "revenue_growth_yoy": -0.055,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 9.9% \u2014 solid profitability",
+            "doc_id": "DOC-0071",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0991
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0071",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 9.9%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue contracted \u22125.5% YoY",
+            "doc_id": "DOC-0071",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.055
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0071",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "revenue contraction \u22125.5% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 9.9% \u2014 solid profitability",
+            "doc_id": "DOC-0071",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0991,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0071",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue contracted \u22125.5% YoY",
+            "doc_id": "DOC-0071",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.055,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0071",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0070": 0.95,
+          "DOC-0071": 0.95,
+          "DOC-0072": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-024",
+        "p_outperform": 0.446,
+        "confidence": 0.65,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 9.9% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue contracted \u22125.5% YoY",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0071"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-025",
+      "sector": "Pharmaceuticals",
+      "market_cap_cr": 240887,
+      "figures": {
+        "revenue_cr": 44828.6,
+        "pat_cr": 5113.9,
+        "revenue_growth_yoy": 0.308,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +30.8% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0074",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.308
+          },
+          {
+            "text": "PAT margin 11.4% \u2014 solid profitability",
+            "doc_id": "DOC-0074",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1141
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0074",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +30.8% YoY",
+          "PAT margin 11.4%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0074",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +30.8% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0074",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.308,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 11.4% \u2014 solid profitability",
+            "doc_id": "DOC-0074",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1141,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0074",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0074",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0073": 0.95,
+          "DOC-0074": 0.95,
+          "DOC-0075": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-025",
+        "p_outperform": 0.6458,
+        "confidence": 0.81,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +30.8% YoY \u2014 strong top-line momentum",
+          "PAT margin 11.4% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0074"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-026",
+      "sector": "IT Services",
+      "market_cap_cr": 5121,
+      "figures": {
+        "revenue_cr": 1307.5,
+        "pat_cr": 184.2,
+        "revenue_growth_yoy": 0.193,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +19.3% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0077",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.193
+          },
+          {
+            "text": "PAT margin 14.1% \u2014 healthy profitability",
+            "doc_id": "DOC-0077",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1409
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0077",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +19.3% YoY",
+          "PAT margin 14.1%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0077",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +19.3% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0077",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.193,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 14.1% \u2014 healthy profitability",
+            "doc_id": "DOC-0077",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1409,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0077",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0077",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0076": 0.95,
+          "DOC-0077": 0.95,
+          "DOC-0078": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-026",
+        "p_outperform": 0.6418,
+        "confidence": 0.81,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +19.3% YoY \u2014 strong top-line momentum",
+          "PAT margin 14.1% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0077"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-027",
+      "sector": "Banking",
+      "market_cap_cr": 43529,
+      "figures": {
+        "revenue_cr": 12593.7,
+        "pat_cr": 1633.8,
+        "revenue_growth_yoy": -0.035,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 13.0% \u2014 healthy profitability",
+            "doc_id": "DOC-0080",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1297
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0080",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 13.0%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue contracted \u22123.5% YoY",
+            "doc_id": "DOC-0080",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.035
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0080",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "revenue contraction \u22123.5% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 13.0% \u2014 healthy profitability",
+            "doc_id": "DOC-0080",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1297,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0080",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue contracted \u22123.5% YoY",
+            "doc_id": "DOC-0080",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.035,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0080",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0079": 0.95,
+          "DOC-0080": 0.95,
+          "DOC-0081": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-027",
+        "p_outperform": 0.4924,
+        "confidence": 0.68,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 13.0% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue contracted \u22123.5% YoY",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0080"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-028",
+      "sector": "Auto Components",
+      "market_cap_cr": 56000,
+      "figures": {
+        "revenue_cr": 20854.6,
+        "pat_cr": 3619.0,
+        "revenue_growth_yoy": 0.27,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +27.0% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0083",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.27
+          },
+          {
+            "text": "PAT margin 17.4% \u2014 healthy profitability",
+            "doc_id": "DOC-0083",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1735
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0083",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +27.0% YoY",
+          "PAT margin 17.4%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0083",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +27.0% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0083",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.27,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 17.4% \u2014 healthy profitability",
+            "doc_id": "DOC-0083",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1735,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0083",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0083",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0082": 0.95,
+          "DOC-0083": 0.95,
+          "DOC-0084": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-028",
+        "p_outperform": 0.7127,
+        "confidence": 0.87,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +27.0% YoY \u2014 strong top-line momentum",
+          "PAT margin 17.4% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0083"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-029",
+      "sector": "FMCG",
+      "market_cap_cr": 124197,
+      "figures": {
+        "revenue_cr": 22925.9,
+        "pat_cr": 1490.4,
+        "revenue_growth_yoy": 0.285,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +28.5% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0086",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.285
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0086",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +28.5% YoY",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "PAT margin 6.5% is thin",
+            "doc_id": "DOC-0086",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.065
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0086",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "thin PAT margin 6.5%"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +28.5% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0086",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.285,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0086",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 6.5% is thin",
+            "doc_id": "DOC-0086",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.065,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0086",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0085": 0.95,
+          "DOC-0086": 0.95,
+          "DOC-0087": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-029",
+        "p_outperform": 0.5906,
+        "confidence": 0.76,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +28.5% YoY \u2014 strong top-line momentum",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "PAT margin 6.5% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0086"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-030",
+      "sector": "Chemicals",
+      "market_cap_cr": 30610,
+      "figures": {
+        "revenue_cr": 13991.3,
+        "pat_cr": 1811.2,
+        "revenue_growth_yoy": 0.164,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +16.4% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0089",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.164
+          },
+          {
+            "text": "PAT margin 12.9% \u2014 healthy profitability",
+            "doc_id": "DOC-0089",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1295
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0089",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +16.4% YoY",
+          "PAT margin 12.9%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0089",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +16.4% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0089",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.164,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 12.9% \u2014 healthy profitability",
+            "doc_id": "DOC-0089",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1295,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0089",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0089",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0088": 0.95,
+          "DOC-0089": 0.95,
+          "DOC-0090": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-030",
+        "p_outperform": 0.6115,
+        "confidence": 0.78,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +16.4% YoY \u2014 strong top-line momentum",
+          "PAT margin 12.9% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0089"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-031",
+      "sector": "Capital Goods",
+      "market_cap_cr": 134099,
+      "figures": {
+        "revenue_cr": 34503.0,
+        "pat_cr": 3985.5,
+        "revenue_growth_yoy": 0.231,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +23.1% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0092",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.231
+          },
+          {
+            "text": "PAT margin 11.6% \u2014 solid profitability",
+            "doc_id": "DOC-0092",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1155
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0092",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +23.1% YoY",
+          "PAT margin 11.6%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0092",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +23.1% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0092",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.231,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 11.6% \u2014 solid profitability",
+            "doc_id": "DOC-0092",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1155,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0092",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0092",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0091": 0.95,
+          "DOC-0092": 0.95,
+          "DOC-0093": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-031",
+        "p_outperform": 0.6361,
+        "confidence": 0.8,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +23.1% YoY \u2014 strong top-line momentum",
+          "PAT margin 11.6% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0092"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-032",
+      "sector": "Textiles",
+      "market_cap_cr": 4688,
+      "figures": {
+        "revenue_cr": 825.3,
+        "pat_cr": 70.5,
+        "revenue_growth_yoy": -0.072,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 8.5% \u2014 solid profitability",
+            "doc_id": "DOC-0095",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0854
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0095",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 8.5%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue contracted \u22127.2% YoY",
+            "doc_id": "DOC-0095",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.072
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0095",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "revenue contraction \u22127.2% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 8.5% \u2014 solid profitability",
+            "doc_id": "DOC-0095",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0854,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0095",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue contracted \u22127.2% YoY",
+            "doc_id": "DOC-0095",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.072,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0095",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0094": 0.95,
+          "DOC-0095": 0.95,
+          "DOC-0096": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-032",
+        "p_outperform": 0.4204,
+        "confidence": 0.67,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 8.5% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue contracted \u22127.2% YoY",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0095"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-033",
+      "sector": "Pharmaceuticals",
+      "market_cap_cr": 69792,
+      "figures": {
+        "revenue_cr": 39639.5,
+        "pat_cr": 6200.9,
+        "revenue_growth_yoy": 0.043,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 15.6% \u2014 healthy profitability",
+            "doc_id": "DOC-0098",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1564
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0098",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 15.6%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue growth of only +4.3% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0098",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.043
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0098",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "weak growth +4.3% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 15.6% \u2014 healthy profitability",
+            "doc_id": "DOC-0098",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1564,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0098",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue growth of only +4.3% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0098",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.043,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0098",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0097": 0.95,
+          "DOC-0098": 0.95,
+          "DOC-0099": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-033",
+        "p_outperform": 0.5693,
+        "confidence": 0.75,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 15.6% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue growth of only +4.3% YoY barely keeps up with inflation",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0098"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-034",
+      "sector": "IT Services",
+      "market_cap_cr": 146033,
+      "figures": {
+        "revenue_cr": 39608.0,
+        "pat_cr": 6835.3,
+        "revenue_growth_yoy": -0.046,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 17.3% \u2014 healthy profitability",
+            "doc_id": "DOC-0101",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1726
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0101",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 17.3%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue contracted \u22124.6% YoY",
+            "doc_id": "DOC-0101",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.046
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0101",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "revenue contraction \u22124.6% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 17.3% \u2014 healthy profitability",
+            "doc_id": "DOC-0101",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1726,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0101",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue contracted \u22124.6% YoY",
+            "doc_id": "DOC-0101",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.046,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0101",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0100": 0.95,
+          "DOC-0101": 0.95,
+          "DOC-0102": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-034",
+        "p_outperform": 0.534,
+        "confidence": 0.72,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 17.3% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue contracted \u22124.6% YoY",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0101"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-035",
+      "sector": "Banking",
+      "market_cap_cr": 8018,
+      "figures": {
+        "revenue_cr": 3859.2,
+        "pat_cr": 565.3,
+        "revenue_growth_yoy": 0.226,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +22.6% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0104",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.226
+          },
+          {
+            "text": "PAT margin 14.6% \u2014 healthy profitability",
+            "doc_id": "DOC-0104",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1465
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0104",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +22.6% YoY",
+          "PAT margin 14.6%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0104",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +22.6% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0104",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.226,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 14.6% \u2014 healthy profitability",
+            "doc_id": "DOC-0104",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1465,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0104",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0104",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0103": 0.95,
+          "DOC-0104": 0.95,
+          "DOC-0105": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-035",
+        "p_outperform": 0.6679,
+        "confidence": 0.83,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +22.6% YoY \u2014 strong top-line momentum",
+          "PAT margin 14.6% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0104"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-036",
+      "sector": "Auto Components",
+      "market_cap_cr": 118326,
+      "figures": {
+        "revenue_cr": 21807.5,
+        "pat_cr": 2550.9,
+        "revenue_growth_yoy": 0.026,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 11.7% \u2014 solid profitability",
+            "doc_id": "DOC-0107",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.117
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0107",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 11.7%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue growth of only +2.6% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0107",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.026
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0107",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "weak growth +2.6% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 11.7% \u2014 solid profitability",
+            "doc_id": "DOC-0107",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.117,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0107",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue growth of only +2.6% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0107",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.026,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0107",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0106": 0.95,
+          "DOC-0107": 0.95,
+          "DOC-0108": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-036",
+        "p_outperform": 0.5147,
+        "confidence": 0.7,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 11.7% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue growth of only +2.6% YoY barely keeps up with inflation",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0107"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-037",
+      "sector": "FMCG",
+      "market_cap_cr": 93314,
+      "figures": {
+        "revenue_cr": 19502.7,
+        "pat_cr": 1358.4,
+        "revenue_growth_yoy": 0.136,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +13.6% YoY \u2014 steady growth",
+            "doc_id": "DOC-0110",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.136
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0110",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +13.6% YoY",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "PAT margin 7.0% is thin",
+            "doc_id": "DOC-0110",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0697
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0110",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "thin PAT margin 7.0%"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +13.6% YoY \u2014 steady growth",
+            "doc_id": "DOC-0110",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.136,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0110",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 7.0% is thin",
+            "doc_id": "DOC-0110",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0697,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0110",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0109": 0.95,
+          "DOC-0110": 0.95,
+          "DOC-0111": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-037",
+        "p_outperform": 0.5275,
+        "confidence": 0.71,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +13.6% YoY \u2014 steady growth",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "PAT margin 7.0% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0110"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-038",
+      "sector": "Chemicals",
+      "market_cap_cr": 42877,
+      "figures": {
+        "revenue_cr": 9690.9,
+        "pat_cr": 810.5,
+        "revenue_growth_yoy": 0.318,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +31.8% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0113",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.318
+          },
+          {
+            "text": "PAT margin 8.4% \u2014 solid profitability",
+            "doc_id": "DOC-0113",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0836
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0113",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +31.8% YoY",
+          "PAT margin 8.4%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0113",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +31.8% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0113",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.318,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 8.4% \u2014 solid profitability",
+            "doc_id": "DOC-0113",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0836,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0113",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0113",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0112": 0.95,
+          "DOC-0113": 0.95,
+          "DOC-0114": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-038",
+        "p_outperform": 0.6116,
+        "confidence": 0.78,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +31.8% YoY \u2014 strong top-line momentum",
+          "PAT margin 8.4% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0113"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-039",
+      "sector": "Capital Goods",
+      "market_cap_cr": 50635,
+      "figures": {
+        "revenue_cr": 20164.0,
+        "pat_cr": 2267.7,
+        "revenue_growth_yoy": -0.032,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 11.2% \u2014 solid profitability",
+            "doc_id": "DOC-0116",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1125
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0116",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 11.2%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue contracted \u22123.2% YoY",
+            "doc_id": "DOC-0116",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.032
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0116",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "revenue contraction \u22123.2% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 11.2% \u2014 solid profitability",
+            "doc_id": "DOC-0116",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1125,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0116",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue contracted \u22123.2% YoY",
+            "doc_id": "DOC-0116",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": -0.032,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0116",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0115": 0.95,
+          "DOC-0116": 0.95,
+          "DOC-0117": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-039",
+        "p_outperform": 0.4748,
+        "confidence": 0.67,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 11.2% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue contracted \u22123.2% YoY",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0116"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-040",
+      "sector": "Textiles",
+      "market_cap_cr": 39216,
+      "figures": {
+        "revenue_cr": 15743.4,
+        "pat_cr": 1926.4,
+        "revenue_growth_yoy": 0.012,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 12.2% \u2014 healthy profitability",
+            "doc_id": "DOC-0119",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1224
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0119",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 12.2%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue growth of only +1.2% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0119",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.012
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0119",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "weak growth +1.2% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 12.2% \u2014 healthy profitability",
+            "doc_id": "DOC-0119",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1224,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0119",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue growth of only +1.2% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0119",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.012,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0119",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0118": 0.95,
+          "DOC-0119": 0.95,
+          "DOC-0120": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-040",
+        "p_outperform": 0.5124,
+        "confidence": 0.7,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 12.2% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue growth of only +1.2% YoY barely keeps up with inflation",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0119"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-041",
+      "sector": "Pharmaceuticals",
+      "market_cap_cr": 21951,
+      "figures": {
+        "revenue_cr": 3937.9,
+        "pat_cr": 505.4,
+        "revenue_growth_yoy": 0.012,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "PAT margin 12.8% \u2014 healthy profitability",
+            "doc_id": "DOC-0122",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1283
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0122",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "PAT margin 12.8%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue growth of only +1.2% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0122",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.012
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0122",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "weak growth +1.2% YoY"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "PAT margin 12.8% \u2014 healthy profitability",
+            "doc_id": "DOC-0122",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1283,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0122",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue growth of only +1.2% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0122",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.012,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0122",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0121": 0.95,
+          "DOC-0122": 0.95,
+          "DOC-0123": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-041",
+        "p_outperform": 0.5191,
+        "confidence": 0.71,
+        "horizon": "5 days",
+        "drivers_for": [
+          "PAT margin 12.8% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue growth of only +1.2% YoY barely keeps up with inflation",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0122"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-042",
+      "sector": "IT Services",
+      "market_cap_cr": 174985,
+      "figures": {
+        "revenue_cr": 38795.9,
+        "pat_cr": 1936.7,
+        "revenue_growth_yoy": 0.015,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0125",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.61
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "Revenue growth of only +1.5% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0125",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.015
+          },
+          {
+            "text": "PAT margin 5.0% is thin",
+            "doc_id": "DOC-0125",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0499
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0125",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "weak growth +1.5% YoY",
+          "thin PAT margin 5.0%"
+        ],
+        "confidence": 0.73
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0125",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "Revenue growth of only +1.5% YoY barely keeps up with inflation",
+            "doc_id": "DOC-0125",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.015,
+            "agent": "bear"
+          },
+          {
+            "text": "PAT margin 5.0% is thin",
+            "doc_id": "DOC-0125",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0499,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0125",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0124": 0.95,
+          "DOC-0125": 0.95,
+          "DOC-0126": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-042",
+        "p_outperform": 0.4327,
+        "confidence": 0.66,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "Revenue growth of only +1.5% YoY barely keeps up with inflation",
+          "PAT margin 5.0% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0125"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-043",
+      "sector": "Banking",
+      "market_cap_cr": 41793,
+      "figures": {
+        "revenue_cr": 10269.3,
+        "pat_cr": 601.0,
+        "revenue_growth_yoy": 0.294,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +29.4% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0128",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.294
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0128",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +29.4% YoY",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "PAT margin 5.9% is thin",
+            "doc_id": "DOC-0128",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0585
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0128",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "thin PAT margin 5.9%"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +29.4% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0128",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.294,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0128",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 5.9% is thin",
+            "doc_id": "DOC-0128",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0585,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0128",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0127": 0.95,
+          "DOC-0128": 0.95,
+          "DOC-0129": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-043",
+        "p_outperform": 0.5833,
+        "confidence": 0.76,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +29.4% YoY \u2014 strong top-line momentum",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "PAT margin 5.9% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0128"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-044",
+      "sector": "Auto Components",
+      "market_cap_cr": 51125,
+      "figures": {
+        "revenue_cr": 21692.1,
+        "pat_cr": 3250.5,
+        "revenue_growth_yoy": 0.243,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +24.3% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0131",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.243
+          },
+          {
+            "text": "PAT margin 15.0% \u2014 healthy profitability",
+            "doc_id": "DOC-0131",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1498
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0131",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +24.3% YoY",
+          "PAT margin 15.0%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0131",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +24.3% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0131",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.243,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 15.0% \u2014 healthy profitability",
+            "doc_id": "DOC-0131",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1498,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0131",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0131",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0130": 0.95,
+          "DOC-0131": 0.95,
+          "DOC-0132": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-044",
+        "p_outperform": 0.6819,
+        "confidence": 0.84,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +24.3% YoY \u2014 strong top-line momentum",
+          "PAT margin 15.0% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0131"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-045",
+      "sector": "FMCG",
+      "market_cap_cr": 18312,
+      "figures": {
+        "revenue_cr": 5084.3,
+        "pat_cr": 510.2,
+        "revenue_growth_yoy": 0.089,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +8.9% YoY \u2014 steady growth",
+            "doc_id": "DOC-0134",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.089
+          },
+          {
+            "text": "PAT margin 10.0% \u2014 solid profitability",
+            "doc_id": "DOC-0134",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1003
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0134",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +8.9% YoY",
+          "PAT margin 10.0%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0134",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +8.9% YoY \u2014 steady growth",
+            "doc_id": "DOC-0134",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.089,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 10.0% \u2014 solid profitability",
+            "doc_id": "DOC-0134",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1003,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0134",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0134",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0133": 0.95,
+          "DOC-0134": 0.95,
+          "DOC-0135": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-045",
+        "p_outperform": 0.5338,
+        "confidence": 0.72,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +8.9% YoY \u2014 steady growth",
+          "PAT margin 10.0% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0134"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-046",
+      "sector": "Chemicals",
+      "market_cap_cr": 64164,
+      "figures": {
+        "revenue_cr": 33025.2,
+        "pat_cr": 4434.3,
+        "revenue_growth_yoy": 0.314,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +31.4% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0137",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.314
+          },
+          {
+            "text": "PAT margin 13.4% \u2014 healthy profitability",
+            "doc_id": "DOC-0137",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1343
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0137",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +31.4% YoY",
+          "PAT margin 13.4%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0137",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +31.4% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0137",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.314,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 13.4% \u2014 healthy profitability",
+            "doc_id": "DOC-0137",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1343,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0137",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0137",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0136": 0.95,
+          "DOC-0137": 0.95,
+          "DOC-0138": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-046",
+        "p_outperform": 0.6686,
+        "confidence": 0.83,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +31.4% YoY \u2014 strong top-line momentum",
+          "PAT margin 13.4% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0137"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-047",
+      "sector": "Capital Goods",
+      "market_cap_cr": 48702,
+      "figures": {
+        "revenue_cr": 18595.9,
+        "pat_cr": 1627.2,
+        "revenue_growth_yoy": 0.265,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +26.5% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0140",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.265
+          },
+          {
+            "text": "PAT margin 8.8% \u2014 solid profitability",
+            "doc_id": "DOC-0140",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0875
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0140",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +26.5% YoY",
+          "PAT margin 8.8%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0140",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +26.5% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0140",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.265,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 8.8% \u2014 solid profitability",
+            "doc_id": "DOC-0140",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0875,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0140",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0140",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0139": 0.95,
+          "DOC-0140": 0.95,
+          "DOC-0141": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-047",
+        "p_outperform": 0.6159,
+        "confidence": 0.79,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +26.5% YoY \u2014 strong top-line momentum",
+          "PAT margin 8.8% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0140"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-048",
+      "sector": "Textiles",
+      "market_cap_cr": 25352,
+      "figures": {
+        "revenue_cr": 9207.2,
+        "pat_cr": 946.6,
+        "revenue_growth_yoy": 0.089,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +8.9% YoY \u2014 steady growth",
+            "doc_id": "DOC-0143",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.089
+          },
+          {
+            "text": "PAT margin 10.3% \u2014 solid profitability",
+            "doc_id": "DOC-0143",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1028
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0143",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +8.9% YoY",
+          "PAT margin 10.3%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0143",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +8.9% YoY \u2014 steady growth",
+            "doc_id": "DOC-0143",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.089,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 10.3% \u2014 solid profitability",
+            "doc_id": "DOC-0143",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1028,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0143",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0143",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0142": 0.95,
+          "DOC-0143": 0.95,
+          "DOC-0144": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-048",
+        "p_outperform": 0.5366,
+        "confidence": 0.72,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +8.9% YoY \u2014 steady growth",
+          "PAT margin 10.3% \u2014 solid profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0143"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-049",
+      "sector": "Pharmaceuticals",
+      "market_cap_cr": 63660,
+      "figures": {
+        "revenue_cr": 11841.4,
+        "pat_cr": 2004.2,
+        "revenue_growth_yoy": 0.097,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +9.7% YoY \u2014 steady growth",
+            "doc_id": "DOC-0146",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.097
+          },
+          {
+            "text": "PAT margin 16.9% \u2014 healthy profitability",
+            "doc_id": "DOC-0146",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1693
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0146",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +9.7% YoY",
+          "PAT margin 16.9%",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.85
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0146",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [],
+        "confidence": 0.49
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +9.7% YoY \u2014 steady growth",
+            "doc_id": "DOC-0146",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.097,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 16.9% \u2014 healthy profitability",
+            "doc_id": "DOC-0146",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.1693,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0146",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0146",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0145": 0.95,
+          "DOC-0146": 0.95,
+          "DOC-0147": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-049",
+        "p_outperform": 0.6161,
+        "confidence": 0.79,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +9.7% YoY \u2014 steady growth",
+          "PAT margin 16.9% \u2014 healthy profitability",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0146"
+        ],
+        "manipulation_flags": []
+      }
+    },
+    {
+      "company_id": "NSE-050",
+      "sector": "IT Services",
+      "market_cap_cr": 132208,
+      "figures": {
+        "revenue_cr": 25124.4,
+        "pat_cr": 1182.9,
+        "revenue_growth_yoy": 0.32,
+        "debt_equity": 0.31
+      },
+      "bull": {
+        "claims": [
+          {
+            "text": "Revenue grew +32.0% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0149",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.32
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0149",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31
+          }
+        ],
+        "key_drivers": [
+          "revenue growth +32.0% YoY",
+          "low leverage (D/E 0.31)"
+        ],
+        "confidence": 0.73
+      },
+      "bear": {
+        "claims": [
+          {
+            "text": "PAT margin 4.7% is thin",
+            "doc_id": "DOC-0149",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0471
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0149",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null
+          }
+        ],
+        "key_drivers": [
+          "thin PAT margin 4.7%"
+        ],
+        "confidence": 0.61
+      },
+      "fact_check": {
+        "verified": [
+          {
+            "text": "Revenue grew +32.0% YoY \u2014 strong top-line momentum",
+            "doc_id": "DOC-0149",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "revenue_growth_yoy",
+            "value": 0.32,
+            "agent": "bull"
+          },
+          {
+            "text": "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom",
+            "doc_id": "DOC-0149",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "debt_equity",
+            "value": 0.31,
+            "agent": "bull"
+          },
+          {
+            "text": "PAT margin 4.7% is thin",
+            "doc_id": "DOC-0149",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": "pat_margin",
+            "value": 0.0471,
+            "agent": "bear"
+          },
+          {
+            "text": "A single quarter's figures are not a trend \u2014 the next filing must confirm",
+            "doc_id": "DOC-0149",
+            "section": "Annual report FY26 \u2014 key figures",
+            "metric": null,
+            "value": null,
+            "agent": "bear"
+          }
+        ],
+        "rejected": [],
+        "quarantined_docs": [],
+        "source_trust": {
+          "DOC-0148": 0.95,
+          "DOC-0149": 0.95,
+          "DOC-0150": 0.7
+        }
+      },
+      "forecast": {
+        "company_id": "NSE-050",
+        "p_outperform": 0.5705,
+        "confidence": 0.75,
+        "horizon": "5 days",
+        "drivers_for": [
+          "Revenue grew +32.0% YoY \u2014 strong top-line momentum",
+          "Debt-to-equity 0.31 \u2014 low leverage, balance-sheet headroom"
+        ],
+        "drivers_against": [
+          "PAT margin 4.7% is thin",
+          "A single quarter's figures are not a trend \u2014 the next filing must confirm"
+        ],
+        "citations": [
+          "DOC-0149"
+        ],
+        "manipulation_flags": []
+      }
+    }
+  ]
+}

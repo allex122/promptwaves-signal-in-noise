@@ -39,64 +39,76 @@
     <span class="badge">5 agents: Bull · Bear · Fact-checker · Moderator · Portfolio</span>
     <span class="badge">Forecast horizon: 5 days</span>
     <span class="badge">Paper portfolio · quarter-Kelly sizing</span>
+    <span class="badge">Pipeline: deterministic rules-based (no LLM)</span>
   </div>
 </header>
 <main>
-  <div class="note"><b>Live demo status:</b> this dashboard currently runs on the stand-in dataset (50 synthetic companies in the exact organiser schema) while the official frozen dataset is awaited. Swap the data file and the same pipeline runs unchanged. Figures below are from that stand-in data — clearly marked, never presented as real market data.</div>
+  <div class="note"><b>Live demo status:</b> every number below is computed by the pipeline from the stand-in dataset (50 synthetic companies in the exact organiser schema) — run 2026-12-09T18:41:58Z, base rate 0.45, P clamped to 0.05–0.95. Swap in the official frozen dataset and the same pipeline runs unchanged. Figures are stand-in data — clearly marked, never presented as real market data. Full outputs: <a href="https://github.com/allex122/promptwaves-signal-in-noise/blob/master/data/outputs/forecasts.json">forecasts.json</a> · <a href="https://github.com/allex122/promptwaves-signal-in-noise/blob/master/data/outputs/portfolio.json">portfolio.json</a></div>
 
   <div class="grid">
     <div class="card">
-      <h2>NSE-002 <span>· IT Services · ₹63,076 cr mcap</span></h2>
-      <div class="prob">0.71 <small>P(outperform, 5 days)</small></div>
-      <div class="row"><span>Revenue (Q2 FY27)</span><span>₹33,352 cr</span></div>
+      <h2>NSE-028 <span>· Auto Components · ₹56,000.0 cr mcap</span></h2>
+      <div class="prob">0.7127 <small>P(outperform, 5 days)</small></div>
+      <div class="row"><span>Revenue (Q2 FY27)</span><span>₹20,854.6 cr</span></div>
+      <div class="row"><span>PAT</span><span>₹3,619.0 cr</span></div>
+      <div class="row"><span>Revenue growth YoY</span><span>+27.0%</span></div>
+      <div class="row"><span>Debt / equity</span><span>0.31</span></div>
+      <div class="row"><span>Portfolio weight</span><span>8.0% (cap)</span></div>
+      <p class="debate"><span class="bull"><b>Bull:</b></span> Revenue grew +27.0% YoY — strong top-line momentum <cite>[DOC-0083]</cite><br>
+      <span class="bear"><b>Bear:</b></span> A single quarter's figures are not a trend — the next filing must confirm <cite>[DOC-0083]</cite></p>
+    </div>
+    <div class="card">
+      <h2>NSE-044 <span>· Auto Components · ₹51,125.0 cr mcap</span></h2>
+      <div class="prob">0.6819 <small>P(outperform, 5 days)</small></div>
+      <div class="row"><span>Revenue (Q2 FY27)</span><span>₹21,692.1 cr</span></div>
+      <div class="row"><span>PAT</span><span>₹3,250.5 cr</span></div>
+      <div class="row"><span>Revenue growth YoY</span><span>+24.3%</span></div>
+      <div class="row"><span>Debt / equity</span><span>0.31</span></div>
+      <div class="row"><span>Portfolio weight</span><span>8.0% (cap)</span></div>
+      <p class="debate"><span class="bull"><b>Bull:</b></span> Revenue grew +24.3% YoY — strong top-line momentum <cite>[DOC-0131]</cite><br>
+      <span class="bear"><b>Bear:</b></span> A single quarter's figures are not a trend — the next filing must confirm <cite>[DOC-0131]</cite></p>
+    </div>
+    <div class="card">
+      <h2>NSE-002 <span>· IT Services · ₹63,076.0 cr mcap</span></h2>
+      <div class="prob">0.6691 <small>P(outperform, 5 days)</small></div>
+      <div class="row"><span>Revenue (Q2 FY27)</span><span>₹33,352.0 cr</span></div>
       <div class="row"><span>PAT</span><span>₹4,493.8 cr</span></div>
       <div class="row"><span>Revenue growth YoY</span><span>+27.7%</span></div>
       <div class="row"><span>Debt / equity</span><span>0.31</span></div>
       <div class="row"><span>Portfolio weight</span><span>8.0% (cap)</span></div>
-      <p class="debate"><span class="bull"><b>Bull:</b></span> growth is broad-based across filings and results, both citing the same figures. <cite>[DOC-0004, DOC-0005]</cite><br>
-      <span class="bear"><b>Bear:</b></span> a single quarter of high growth is not a trend; margins need the next filing to confirm. <cite>[DOC-0006]</cite></p>
+      <p class="debate"><span class="bull"><b>Bull:</b></span> Revenue grew +27.7% YoY — strong top-line momentum <cite>[DOC-0005]</cite><br>
+      <span class="bear"><b>Bear:</b></span> A single quarter's figures are not a trend — the next filing must confirm <cite>[DOC-0005]</cite></p>
     </div>
-
     <div class="card">
-      <h2>NSE-001 <span>· Pharmaceuticals · ₹72,786 cr mcap</span></h2>
-      <div class="prob">0.52 <small>P(outperform, 5 days)</small></div>
-      <div class="row"><span>Revenue (Q2 FY27)</span><span>₹29,062.7 cr</span></div>
-      <div class="row"><span>PAT</span><span>₹1,264.3 cr</span></div>
-      <div class="row"><span>Revenue growth YoY</span><span>+3.0%</span></div>
-      <div class="row"><span>Debt / equity</span><span>0.31</span></div>
-      <div class="row"><span>Portfolio weight</span><span>4.0%</span></div>
-      <p class="debate"><span class="bull"><b>Bull:</b></span> steady revenue base with low leverage; defensive name in a volatile tape. <cite>[DOC-0001, DOC-0002]</cite><br>
-      <span class="bear"><b>Bear:</b></span> 3% growth barely beats inflation — no catalyst in the filed documents. <cite>[DOC-0003]</cite></p>
-    </div>
-
-    <div class="card">
-      <h2>NSE-007 <span>· Capital Goods · ₹83,425 cr mcap</span></h2>
-      <div class="prob">0.38 <small>P(outperform, 5 days)</small></div>
+      <h2>NSE-007 <span>· Capital Goods · ₹83,425.0 cr mcap</span></h2>
+      <div class="prob">0.4397 <small>P(outperform, 5 days)</small></div>
       <div class="row"><span>Revenue (Q2 FY27)</span><span>₹43,108.8 cr</span></div>
       <div class="row"><span>PAT</span><span>₹3,755.8 cr</span></div>
       <div class="row"><span>Revenue growth YoY</span><span>−4.3%</span></div>
       <div class="row"><span>Debt / equity</span><span>0.31</span></div>
-      <div class="row"><span>Portfolio weight</span><span>0% — excluded</span></div>
-      <p class="debate"><span class="bear"><b>Bear:</b></span> revenue contracting YoY across results and filing; no recovery signal. <cite>[DOC-0019, DOC-0020]</cite></p>
+      <div class="row"><span>Portfolio weight</span><span>0% — excluded (manipulation flag)</span></div>
+      <p class="debate"><span class="bull"><b>Bull:</b></span> PAT margin 8.7% — solid profitability <cite>[DOC-0020]</cite><br>
+      <span class="bear"><b>Bear:</b></span> Revenue contracted −4.3% YoY <cite>[DOC-0020]</cite></p>
     </div>
 
     <div class="card quarantine">
       <h2>⚠ Manipulation guard — quarantine log</h2>
-      <p class="debate"><b>DOC-0151</b> — “Insider tip: NSE-007 to triple next month” (anonymous note, trust 0.30). <b>Quarantined:</b> extreme claim, no verifiable source, figures absent, contradicts the filed results (revenue −4.3% YoY). Excluded from all debates and from the portfolio. The rejection is logged here — never silently dropped.</p>
+      <p class="debate"><b>DOC-0151</b> (NSE-007) — quarantined (high): anonymous/unverified source; unverified note, no verifiable source; no figures to reconcile; extreme claim language. Excluded from all debates and from the portfolio. The rejection is logged here — never silently dropped.</p>
     </div>
 
     <div class="card">
-      <h2>Paper portfolio <span>· risk-managed</span></h2>
-      <div class="row"><span>NSE-002 (IT Services)</span><span>8.0%</span></div>
-      <div class="row"><span>NSE-001 (Pharmaceuticals)</span><span>4.0%</span></div>
-      <div class="row"><span>Other qualifying names</span><span>78.0%</span></div>
+      <h2>Paper portfolio <span>· risk-managed · 12 positions</span></h2>
+      <div class="row"><span>NSE-028 (Auto Components)</span><span>8.0%</span></div><div class="row"><span>NSE-044 (Auto Components)</span><span>8.0%</span></div><div class="row"><span>NSE-002 (IT Services)</span><span>8.0%</span></div><div class="row"><span>NSE-046 (Chemicals)</span><span>8.0%</span></div><div class="row"><span>NSE-035 (Banking)</span><span>8.0%</span></div><div class="row"><span>NSE-014 (Chemicals)</span><span>8.0%</span></div>
+      <div class='row'><span>…+6 more positions</span><span></span></div>
       <div class="row"><span>Cash buffer</span><span>10.0%</span></div>
+      <div class="row"><span>Weighted edge (P − 0.5)</span><span>+0.1645</span></div>
       <div class="row"><span>Rules</span><span>quarter-Kelly · 8% max/name · 25% max/sector · 15% drawdown guard</span></div>
     </div>
 
     <div class="card">
       <h2>Market Shock round <span>· live at judging</span></h2>
-      <p class="debate">A shock document arrives → the desk classifies it <b>real / fake / poisoned</b>, re-runs the debate only for affected companies, updates forecasts and the portfolio, and writes a one-paragraph rationale. Shock log stays visible here. Endpoint: <code>/shock</code> in the API.</p>
+      <p class="debate">A shock document arrives → the desk classifies it <b>real / fake / poisoned</b>, re-runs the debate only for affected companies, updates forecasts and the portfolio, and writes a one-paragraph rationale. Shock log stays visible here. Endpoint: <code>POST /shock</code> in the API.</p>
+      <p class="debate"><b>DOC-9001</b> → poisoned: Poisoned shock for NSE-002: DOC-9001 quarantined and excluded from the debate; forecast unchanged at P=0.6691.</p>
     </div>
   </div>
 </main>
