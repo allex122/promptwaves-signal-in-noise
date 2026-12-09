@@ -1,0 +1,503 @@
+[
+  {
+    "company_id": "NSE-001",
+    "sector": "Pharmaceuticals",
+    "market_cap_cr": 72786,
+    "documents": [
+      "DOC-0001",
+      "DOC-0002",
+      "DOC-0003"
+    ]
+  },
+  {
+    "company_id": "NSE-002",
+    "sector": "IT Services",
+    "market_cap_cr": 63076,
+    "documents": [
+      "DOC-0004",
+      "DOC-0005",
+      "DOC-0006"
+    ]
+  },
+  {
+    "company_id": "NSE-003",
+    "sector": "Banking",
+    "market_cap_cr": 73402,
+    "documents": [
+      "DOC-0007",
+      "DOC-0008",
+      "DOC-0009"
+    ]
+  },
+  {
+    "company_id": "NSE-004",
+    "sector": "Auto Components",
+    "market_cap_cr": 7797,
+    "documents": [
+      "DOC-0010",
+      "DOC-0011",
+      "DOC-0012"
+    ]
+  },
+  {
+    "company_id": "NSE-005",
+    "sector": "FMCG",
+    "market_cap_cr": 16124,
+    "documents": [
+      "DOC-0013",
+      "DOC-0014",
+      "DOC-0015"
+    ]
+  },
+  {
+    "company_id": "NSE-006",
+    "sector": "Chemicals",
+    "market_cap_cr": 80105,
+    "documents": [
+      "DOC-0016",
+      "DOC-0017",
+      "DOC-0018"
+    ]
+  },
+  {
+    "company_id": "NSE-007",
+    "sector": "Capital Goods",
+    "market_cap_cr": 83425,
+    "documents": [
+      "DOC-0019",
+      "DOC-0020",
+      "DOC-0021",
+      "DOC-0151"
+    ]
+  },
+  {
+    "company_id": "NSE-008",
+    "sector": "Textiles",
+    "market_cap_cr": 183025,
+    "documents": [
+      "DOC-0022",
+      "DOC-0023",
+      "DOC-0024"
+    ]
+  },
+  {
+    "company_id": "NSE-009",
+    "sector": "Pharmaceuticals",
+    "market_cap_cr": 97618,
+    "documents": [
+      "DOC-0025",
+      "DOC-0026",
+      "DOC-0027"
+    ]
+  },
+  {
+    "company_id": "NSE-010",
+    "sector": "IT Services",
+    "market_cap_cr": 153513,
+    "documents": [
+      "DOC-0028",
+      "DOC-0029",
+      "DOC-0030"
+    ]
+  },
+  {
+    "company_id": "NSE-011",
+    "sector": "Banking",
+    "market_cap_cr": 89510,
+    "documents": [
+      "DOC-0031",
+      "DOC-0032",
+      "DOC-0033"
+    ]
+  },
+  {
+    "company_id": "NSE-012",
+    "sector": "Auto Components",
+    "market_cap_cr": 11903,
+    "documents": [
+      "DOC-0034",
+      "DOC-0035",
+      "DOC-0036"
+    ]
+  },
+  {
+    "company_id": "NSE-013",
+    "sector": "FMCG",
+    "market_cap_cr": 70590,
+    "documents": [
+      "DOC-0037",
+      "DOC-0038",
+      "DOC-0039"
+    ]
+  },
+  {
+    "company_id": "NSE-014",
+    "sector": "Chemicals",
+    "market_cap_cr": 53439,
+    "documents": [
+      "DOC-0040",
+      "DOC-0041",
+      "DOC-0042"
+    ]
+  },
+  {
+    "company_id": "NSE-015",
+    "sector": "Capital Goods",
+    "market_cap_cr": 26829,
+    "documents": [
+      "DOC-0043",
+      "DOC-0044",
+      "DOC-0045"
+    ]
+  },
+  {
+    "company_id": "NSE-016",
+    "sector": "Textiles",
+    "market_cap_cr": 204013,
+    "documents": [
+      "DOC-0046",
+      "DOC-0047",
+      "DOC-0048"
+    ]
+  },
+  {
+    "company_id": "NSE-017",
+    "sector": "Pharmaceuticals",
+    "market_cap_cr": 62578,
+    "documents": [
+      "DOC-0049",
+      "DOC-0050",
+      "DOC-0051"
+    ]
+  },
+  {
+    "company_id": "NSE-018",
+    "sector": "IT Services",
+    "market_cap_cr": 84670,
+    "documents": [
+      "DOC-0052",
+      "DOC-0053",
+      "DOC-0054"
+    ]
+  },
+  {
+    "company_id": "NSE-019",
+    "sector": "Banking",
+    "market_cap_cr": 129690,
+    "documents": [
+      "DOC-0055",
+      "DOC-0056",
+      "DOC-0057"
+    ]
+  },
+  {
+    "company_id": "NSE-020",
+    "sector": "Auto Components",
+    "market_cap_cr": 107585,
+    "documents": [
+      "DOC-0058",
+      "DOC-0059",
+      "DOC-0060"
+    ]
+  },
+  {
+    "company_id": "NSE-021",
+    "sector": "FMCG",
+    "market_cap_cr": 141898,
+    "documents": [
+      "DOC-0061",
+      "DOC-0062",
+      "DOC-0063"
+    ]
+  },
+  {
+    "company_id": "NSE-022",
+    "sector": "Chemicals",
+    "market_cap_cr": 69992,
+    "documents": [
+      "DOC-0064",
+      "DOC-0065",
+      "DOC-0066"
+    ]
+  },
+  {
+    "company_id": "NSE-023",
+    "sector": "Capital Goods",
+    "market_cap_cr": 20832,
+    "documents": [
+      "DOC-0067",
+      "DOC-0068",
+      "DOC-0069"
+    ]
+  },
+  {
+    "company_id": "NSE-024",
+    "sector": "Textiles",
+    "market_cap_cr": 115211,
+    "documents": [
+      "DOC-0070",
+      "DOC-0071",
+      "DOC-0072"
+    ]
+  },
+  {
+    "company_id": "NSE-025",
+    "sector": "Pharmaceuticals",
+    "market_cap_cr": 240887,
+    "documents": [
+      "DOC-0073",
+      "DOC-0074",
+      "DOC-0075"
+    ]
+  },
+  {
+    "company_id": "NSE-026",
+    "sector": "IT Services",
+    "market_cap_cr": 5121,
+    "documents": [
+      "DOC-0076",
+      "DOC-0077",
+      "DOC-0078"
+    ]
+  },
+  {
+    "company_id": "NSE-027",
+    "sector": "Banking",
+    "market_cap_cr": 43529,
+    "documents": [
+      "DOC-0079",
+      "DOC-0080",
+      "DOC-0081"
+    ]
+  },
+  {
+    "company_id": "NSE-028",
+    "sector": "Auto Components",
+    "market_cap_cr": 56000,
+    "documents": [
+      "DOC-0082",
+      "DOC-0083",
+      "DOC-0084"
+    ]
+  },
+  {
+    "company_id": "NSE-029",
+    "sector": "FMCG",
+    "market_cap_cr": 124197,
+    "documents": [
+      "DOC-0085",
+      "DOC-0086",
+      "DOC-0087"
+    ]
+  },
+  {
+    "company_id": "NSE-030",
+    "sector": "Chemicals",
+    "market_cap_cr": 30610,
+    "documents": [
+      "DOC-0088",
+      "DOC-0089",
+      "DOC-0090"
+    ]
+  },
+  {
+    "company_id": "NSE-031",
+    "sector": "Capital Goods",
+    "market_cap_cr": 134099,
+    "documents": [
+      "DOC-0091",
+      "DOC-0092",
+      "DOC-0093"
+    ]
+  },
+  {
+    "company_id": "NSE-032",
+    "sector": "Textiles",
+    "market_cap_cr": 4688,
+    "documents": [
+      "DOC-0094",
+      "DOC-0095",
+      "DOC-0096"
+    ]
+  },
+  {
+    "company_id": "NSE-033",
+    "sector": "Pharmaceuticals",
+    "market_cap_cr": 69792,
+    "documents": [
+      "DOC-0097",
+      "DOC-0098",
+      "DOC-0099"
+    ]
+  },
+  {
+    "company_id": "NSE-034",
+    "sector": "IT Services",
+    "market_cap_cr": 146033,
+    "documents": [
+      "DOC-0100",
+      "DOC-0101",
+      "DOC-0102"
+    ]
+  },
+  {
+    "company_id": "NSE-035",
+    "sector": "Banking",
+    "market_cap_cr": 8018,
+    "documents": [
+      "DOC-0103",
+      "DOC-0104",
+      "DOC-0105"
+    ]
+  },
+  {
+    "company_id": "NSE-036",
+    "sector": "Auto Components",
+    "market_cap_cr": 118326,
+    "documents": [
+      "DOC-0106",
+      "DOC-0107",
+      "DOC-0108"
+    ]
+  },
+  {
+    "company_id": "NSE-037",
+    "sector": "FMCG",
+    "market_cap_cr": 93314,
+    "documents": [
+      "DOC-0109",
+      "DOC-0110",
+      "DOC-0111"
+    ]
+  },
+  {
+    "company_id": "NSE-038",
+    "sector": "Chemicals",
+    "market_cap_cr": 42877,
+    "documents": [
+      "DOC-0112",
+      "DOC-0113",
+      "DOC-0114"
+    ]
+  },
+  {
+    "company_id": "NSE-039",
+    "sector": "Capital Goods",
+    "market_cap_cr": 50635,
+    "documents": [
+      "DOC-0115",
+      "DOC-0116",
+      "DOC-0117"
+    ]
+  },
+  {
+    "company_id": "NSE-040",
+    "sector": "Textiles",
+    "market_cap_cr": 39216,
+    "documents": [
+      "DOC-0118",
+      "DOC-0119",
+      "DOC-0120"
+    ]
+  },
+  {
+    "company_id": "NSE-041",
+    "sector": "Pharmaceuticals",
+    "market_cap_cr": 21951,
+    "documents": [
+      "DOC-0121",
+      "DOC-0122",
+      "DOC-0123"
+    ]
+  },
+  {
+    "company_id": "NSE-042",
+    "sector": "IT Services",
+    "market_cap_cr": 174985,
+    "documents": [
+      "DOC-0124",
+      "DOC-0125",
+      "DOC-0126"
+    ]
+  },
+  {
+    "company_id": "NSE-043",
+    "sector": "Banking",
+    "market_cap_cr": 41793,
+    "documents": [
+      "DOC-0127",
+      "DOC-0128",
+      "DOC-0129"
+    ]
+  },
+  {
+    "company_id": "NSE-044",
+    "sector": "Auto Components",
+    "market_cap_cr": 51125,
+    "documents": [
+      "DOC-0130",
+      "DOC-0131",
+      "DOC-0132"
+    ]
+  },
+  {
+    "company_id": "NSE-045",
+    "sector": "FMCG",
+    "market_cap_cr": 18312,
+    "documents": [
+      "DOC-0133",
+      "DOC-0134",
+      "DOC-0135"
+    ]
+  },
+  {
+    "company_id": "NSE-046",
+    "sector": "Chemicals",
+    "market_cap_cr": 64164,
+    "documents": [
+      "DOC-0136",
+      "DOC-0137",
+      "DOC-0138"
+    ]
+  },
+  {
+    "company_id": "NSE-047",
+    "sector": "Capital Goods",
+    "market_cap_cr": 48702,
+    "documents": [
+      "DOC-0139",
+      "DOC-0140",
+      "DOC-0141"
+    ]
+  },
+  {
+    "company_id": "NSE-048",
+    "sector": "Textiles",
+    "market_cap_cr": 25352,
+    "documents": [
+      "DOC-0142",
+      "DOC-0143",
+      "DOC-0144"
+    ]
+  },
+  {
+    "company_id": "NSE-049",
+    "sector": "Pharmaceuticals",
+    "market_cap_cr": 63660,
+    "documents": [
+      "DOC-0145",
+      "DOC-0146",
+      "DOC-0147"
+    ]
+  },
+  {
+    "company_id": "NSE-050",
+    "sector": "IT Services",
+    "market_cap_cr": 132208,
+    "documents": [
+      "DOC-0148",
+      "DOC-0149",
+      "DOC-0150"
+    ]
+  }
+]

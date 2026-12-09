@@ -1,0 +1,2413 @@
+[
+  {
+    "doc_id": "DOC-0001",
+    "company_id": "NSE-001",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-001 (Pharmaceuticals) reported revenue Rs 29062.7 cr and PAT Rs 1264.3 cr in Q2 FY27, revenue growth 3.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 29062.7,
+      "pat_cr": 1264.3,
+      "revenue_growth_yoy": 0.03,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0002",
+    "company_id": "NSE-001",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-001 (Pharmaceuticals) reported revenue Rs 29062.7 cr and PAT Rs 1264.3 cr in Q2 FY27, revenue growth 3.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 29062.7,
+      "pat_cr": 1264.3,
+      "revenue_growth_yoy": 0.03,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0003",
+    "company_id": "NSE-001",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-001 (Pharmaceuticals) reported revenue Rs 29062.7 cr and PAT Rs 1264.3 cr in Q2 FY27, revenue growth 3.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 29062.7,
+      "pat_cr": 1264.3,
+      "revenue_growth_yoy": 0.03,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0004",
+    "company_id": "NSE-002",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-002 (IT Services) reported revenue Rs 33352.0 cr and PAT Rs 4493.8 cr in Q2 FY27, revenue growth 27.7% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 33352.0,
+      "pat_cr": 4493.8,
+      "revenue_growth_yoy": 0.277,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0005",
+    "company_id": "NSE-002",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-002 (IT Services) reported revenue Rs 33352.0 cr and PAT Rs 4493.8 cr in Q2 FY27, revenue growth 27.7% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 33352.0,
+      "pat_cr": 4493.8,
+      "revenue_growth_yoy": 0.277,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0006",
+    "company_id": "NSE-002",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-002 (IT Services) reported revenue Rs 33352.0 cr and PAT Rs 4493.8 cr in Q2 FY27, revenue growth 27.7% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 33352.0,
+      "pat_cr": 4493.8,
+      "revenue_growth_yoy": 0.277,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0007",
+    "company_id": "NSE-003",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-003 (Banking) reported revenue Rs 19448.9 cr and PAT Rs 859.1 cr in Q2 FY27, revenue growth 0.7% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 19448.9,
+      "pat_cr": 859.1,
+      "revenue_growth_yoy": 0.007,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0008",
+    "company_id": "NSE-003",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-003 (Banking) reported revenue Rs 19448.9 cr and PAT Rs 859.1 cr in Q2 FY27, revenue growth 0.7% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 19448.9,
+      "pat_cr": 859.1,
+      "revenue_growth_yoy": 0.007,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0009",
+    "company_id": "NSE-003",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-003 (Banking) reported revenue Rs 19448.9 cr and PAT Rs 859.1 cr in Q2 FY27, revenue growth 0.7% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 19448.9,
+      "pat_cr": 859.1,
+      "revenue_growth_yoy": 0.007,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0010",
+    "company_id": "NSE-004",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-004 (Auto Components) reported revenue Rs 1972.9 cr and PAT Rs 133.8 cr in Q2 FY27, revenue growth 18.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 1972.9,
+      "pat_cr": 133.8,
+      "revenue_growth_yoy": 0.18,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0011",
+    "company_id": "NSE-004",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-004 (Auto Components) reported revenue Rs 1972.9 cr and PAT Rs 133.8 cr in Q2 FY27, revenue growth 18.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 1972.9,
+      "pat_cr": 133.8,
+      "revenue_growth_yoy": 0.18,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0012",
+    "company_id": "NSE-004",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-004 (Auto Components) reported revenue Rs 1972.9 cr and PAT Rs 133.8 cr in Q2 FY27, revenue growth 18.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 1972.9,
+      "pat_cr": 133.8,
+      "revenue_growth_yoy": 0.18,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0013",
+    "company_id": "NSE-005",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-005 (FMCG) reported revenue Rs 10543.5 cr and PAT Rs 1291.5 cr in Q2 FY27, revenue growth 24.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 10543.5,
+      "pat_cr": 1291.5,
+      "revenue_growth_yoy": 0.244,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0014",
+    "company_id": "NSE-005",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-005 (FMCG) reported revenue Rs 10543.5 cr and PAT Rs 1291.5 cr in Q2 FY27, revenue growth 24.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 10543.5,
+      "pat_cr": 1291.5,
+      "revenue_growth_yoy": 0.244,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0015",
+    "company_id": "NSE-005",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-005 (FMCG) reported revenue Rs 10543.5 cr and PAT Rs 1291.5 cr in Q2 FY27, revenue growth 24.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 10543.5,
+      "pat_cr": 1291.5,
+      "revenue_growth_yoy": 0.244,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0016",
+    "company_id": "NSE-006",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-006 (Chemicals) reported revenue Rs 36417.2 cr and PAT Rs 5016.1 cr in Q2 FY27, revenue growth 5.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 36417.2,
+      "pat_cr": 5016.1,
+      "revenue_growth_yoy": 0.056,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0017",
+    "company_id": "NSE-006",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-006 (Chemicals) reported revenue Rs 36417.2 cr and PAT Rs 5016.1 cr in Q2 FY27, revenue growth 5.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 36417.2,
+      "pat_cr": 5016.1,
+      "revenue_growth_yoy": 0.056,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0018",
+    "company_id": "NSE-006",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-006 (Chemicals) reported revenue Rs 36417.2 cr and PAT Rs 5016.1 cr in Q2 FY27, revenue growth 5.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 36417.2,
+      "pat_cr": 5016.1,
+      "revenue_growth_yoy": 0.056,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0019",
+    "company_id": "NSE-007",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-007 (Capital Goods) reported revenue Rs 43108.8 cr and PAT Rs 3755.8 cr in Q2 FY27, revenue growth -4.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 43108.8,
+      "pat_cr": 3755.8,
+      "revenue_growth_yoy": -0.043,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0020",
+    "company_id": "NSE-007",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-007 (Capital Goods) reported revenue Rs 43108.8 cr and PAT Rs 3755.8 cr in Q2 FY27, revenue growth -4.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 43108.8,
+      "pat_cr": 3755.8,
+      "revenue_growth_yoy": -0.043,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0021",
+    "company_id": "NSE-007",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-007 (Capital Goods) reported revenue Rs 43108.8 cr and PAT Rs 3755.8 cr in Q2 FY27, revenue growth -4.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 43108.8,
+      "pat_cr": 3755.8,
+      "revenue_growth_yoy": -0.043,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0022",
+    "company_id": "NSE-008",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-008 (Textiles) reported revenue Rs 38259.3 cr and PAT Rs 4764.1 cr in Q2 FY27, revenue growth 24.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 38259.3,
+      "pat_cr": 4764.1,
+      "revenue_growth_yoy": 0.243,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0023",
+    "company_id": "NSE-008",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-008 (Textiles) reported revenue Rs 38259.3 cr and PAT Rs 4764.1 cr in Q2 FY27, revenue growth 24.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 38259.3,
+      "pat_cr": 4764.1,
+      "revenue_growth_yoy": 0.243,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0024",
+    "company_id": "NSE-008",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-008 (Textiles) reported revenue Rs 38259.3 cr and PAT Rs 4764.1 cr in Q2 FY27, revenue growth 24.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 38259.3,
+      "pat_cr": 4764.1,
+      "revenue_growth_yoy": 0.243,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0025",
+    "company_id": "NSE-009",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-009 (Pharmaceuticals) reported revenue Rs 24501.3 cr and PAT Rs 4318.0 cr in Q2 FY27, revenue growth 7.1% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 24501.3,
+      "pat_cr": 4318.0,
+      "revenue_growth_yoy": 0.071,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0026",
+    "company_id": "NSE-009",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-009 (Pharmaceuticals) reported revenue Rs 24501.3 cr and PAT Rs 4318.0 cr in Q2 FY27, revenue growth 7.1% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 24501.3,
+      "pat_cr": 4318.0,
+      "revenue_growth_yoy": 0.071,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0027",
+    "company_id": "NSE-009",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-009 (Pharmaceuticals) reported revenue Rs 24501.3 cr and PAT Rs 4318.0 cr in Q2 FY27, revenue growth 7.1% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 24501.3,
+      "pat_cr": 4318.0,
+      "revenue_growth_yoy": 0.071,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0028",
+    "company_id": "NSE-010",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-010 (IT Services) reported revenue Rs 37459.7 cr and PAT Rs 4742.1 cr in Q2 FY27, revenue growth 26.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 37459.7,
+      "pat_cr": 4742.1,
+      "revenue_growth_yoy": 0.265,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0029",
+    "company_id": "NSE-010",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-010 (IT Services) reported revenue Rs 37459.7 cr and PAT Rs 4742.1 cr in Q2 FY27, revenue growth 26.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 37459.7,
+      "pat_cr": 4742.1,
+      "revenue_growth_yoy": 0.265,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0030",
+    "company_id": "NSE-010",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-010 (IT Services) reported revenue Rs 37459.7 cr and PAT Rs 4742.1 cr in Q2 FY27, revenue growth 26.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 37459.7,
+      "pat_cr": 4742.1,
+      "revenue_growth_yoy": 0.265,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0031",
+    "company_id": "NSE-011",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-011 (Banking) reported revenue Rs 31942.1 cr and PAT Rs 1482.6 cr in Q2 FY27, revenue growth 1.1% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 31942.1,
+      "pat_cr": 1482.6,
+      "revenue_growth_yoy": 0.011,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0032",
+    "company_id": "NSE-011",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-011 (Banking) reported revenue Rs 31942.1 cr and PAT Rs 1482.6 cr in Q2 FY27, revenue growth 1.1% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 31942.1,
+      "pat_cr": 1482.6,
+      "revenue_growth_yoy": 0.011,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0033",
+    "company_id": "NSE-011",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-011 (Banking) reported revenue Rs 31942.1 cr and PAT Rs 1482.6 cr in Q2 FY27, revenue growth 1.1% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 31942.1,
+      "pat_cr": 1482.6,
+      "revenue_growth_yoy": 0.011,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0034",
+    "company_id": "NSE-012",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-012 (Auto Components) reported revenue Rs 4326.8 cr and PAT Rs 314.1 cr in Q2 FY27, revenue growth -4.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 4326.8,
+      "pat_cr": 314.1,
+      "revenue_growth_yoy": -0.04,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0035",
+    "company_id": "NSE-012",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-012 (Auto Components) reported revenue Rs 4326.8 cr and PAT Rs 314.1 cr in Q2 FY27, revenue growth -4.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 4326.8,
+      "pat_cr": 314.1,
+      "revenue_growth_yoy": -0.04,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0036",
+    "company_id": "NSE-012",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-012 (Auto Components) reported revenue Rs 4326.8 cr and PAT Rs 314.1 cr in Q2 FY27, revenue growth -4.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 4326.8,
+      "pat_cr": 314.1,
+      "revenue_growth_yoy": -0.04,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0037",
+    "company_id": "NSE-013",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-013 (FMCG) reported revenue Rs 28897.3 cr and PAT Rs 2631.9 cr in Q2 FY27, revenue growth 6.8% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 28897.3,
+      "pat_cr": 2631.9,
+      "revenue_growth_yoy": 0.068,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0038",
+    "company_id": "NSE-013",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-013 (FMCG) reported revenue Rs 28897.3 cr and PAT Rs 2631.9 cr in Q2 FY27, revenue growth 6.8% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 28897.3,
+      "pat_cr": 2631.9,
+      "revenue_growth_yoy": 0.068,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0039",
+    "company_id": "NSE-013",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-013 (FMCG) reported revenue Rs 28897.3 cr and PAT Rs 2631.9 cr in Q2 FY27, revenue growth 6.8% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 28897.3,
+      "pat_cr": 2631.9,
+      "revenue_growth_yoy": 0.068,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0040",
+    "company_id": "NSE-014",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-014 (Chemicals) reported revenue Rs 12600.4 cr and PAT Rs 2156.3 cr in Q2 FY27, revenue growth 17.9% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 12600.4,
+      "pat_cr": 2156.3,
+      "revenue_growth_yoy": 0.179,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0041",
+    "company_id": "NSE-014",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-014 (Chemicals) reported revenue Rs 12600.4 cr and PAT Rs 2156.3 cr in Q2 FY27, revenue growth 17.9% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 12600.4,
+      "pat_cr": 2156.3,
+      "revenue_growth_yoy": 0.179,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0042",
+    "company_id": "NSE-014",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-014 (Chemicals) reported revenue Rs 12600.4 cr and PAT Rs 2156.3 cr in Q2 FY27, revenue growth 17.9% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 12600.4,
+      "pat_cr": 2156.3,
+      "revenue_growth_yoy": 0.179,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0043",
+    "company_id": "NSE-015",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-015 (Capital Goods) reported revenue Rs 8364.3 cr and PAT Rs 1188.4 cr in Q2 FY27, revenue growth -1.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 8364.3,
+      "pat_cr": 1188.4,
+      "revenue_growth_yoy": -0.015,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0044",
+    "company_id": "NSE-015",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-015 (Capital Goods) reported revenue Rs 8364.3 cr and PAT Rs 1188.4 cr in Q2 FY27, revenue growth -1.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 8364.3,
+      "pat_cr": 1188.4,
+      "revenue_growth_yoy": -0.015,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0045",
+    "company_id": "NSE-015",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-015 (Capital Goods) reported revenue Rs 8364.3 cr and PAT Rs 1188.4 cr in Q2 FY27, revenue growth -1.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 8364.3,
+      "pat_cr": 1188.4,
+      "revenue_growth_yoy": -0.015,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0046",
+    "company_id": "NSE-016",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-016 (Textiles) reported revenue Rs 44536.9 cr and PAT Rs 5772.0 cr in Q2 FY27, revenue growth 14.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 44536.9,
+      "pat_cr": 5772.0,
+      "revenue_growth_yoy": 0.143,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0047",
+    "company_id": "NSE-016",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-016 (Textiles) reported revenue Rs 44536.9 cr and PAT Rs 5772.0 cr in Q2 FY27, revenue growth 14.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 44536.9,
+      "pat_cr": 5772.0,
+      "revenue_growth_yoy": 0.143,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0048",
+    "company_id": "NSE-016",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-016 (Textiles) reported revenue Rs 44536.9 cr and PAT Rs 5772.0 cr in Q2 FY27, revenue growth 14.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 44536.9,
+      "pat_cr": 5772.0,
+      "revenue_growth_yoy": 0.143,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0049",
+    "company_id": "NSE-017",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-017 (Pharmaceuticals) reported revenue Rs 38054.1 cr and PAT Rs 5656.4 cr in Q2 FY27, revenue growth 1.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 38054.1,
+      "pat_cr": 5656.4,
+      "revenue_growth_yoy": 0.012,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0050",
+    "company_id": "NSE-017",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-017 (Pharmaceuticals) reported revenue Rs 38054.1 cr and PAT Rs 5656.4 cr in Q2 FY27, revenue growth 1.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 38054.1,
+      "pat_cr": 5656.4,
+      "revenue_growth_yoy": 0.012,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0051",
+    "company_id": "NSE-017",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-017 (Pharmaceuticals) reported revenue Rs 38054.1 cr and PAT Rs 5656.4 cr in Q2 FY27, revenue growth 1.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 38054.1,
+      "pat_cr": 5656.4,
+      "revenue_growth_yoy": 0.012,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0052",
+    "company_id": "NSE-018",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-018 (IT Services) reported revenue Rs 14743.0 cr and PAT Rs 1142.3 cr in Q2 FY27, revenue growth 0.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 14743.0,
+      "pat_cr": 1142.3,
+      "revenue_growth_yoy": 0.004,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0053",
+    "company_id": "NSE-018",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-018 (IT Services) reported revenue Rs 14743.0 cr and PAT Rs 1142.3 cr in Q2 FY27, revenue growth 0.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 14743.0,
+      "pat_cr": 1142.3,
+      "revenue_growth_yoy": 0.004,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0054",
+    "company_id": "NSE-018",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-018 (IT Services) reported revenue Rs 14743.0 cr and PAT Rs 1142.3 cr in Q2 FY27, revenue growth 0.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 14743.0,
+      "pat_cr": 1142.3,
+      "revenue_growth_yoy": 0.004,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0055",
+    "company_id": "NSE-019",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-019 (Banking) reported revenue Rs 39535.4 cr and PAT Rs 3323.1 cr in Q2 FY27, revenue growth 18.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 39535.4,
+      "pat_cr": 3323.1,
+      "revenue_growth_yoy": 0.182,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0056",
+    "company_id": "NSE-019",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-019 (Banking) reported revenue Rs 39535.4 cr and PAT Rs 3323.1 cr in Q2 FY27, revenue growth 18.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 39535.4,
+      "pat_cr": 3323.1,
+      "revenue_growth_yoy": 0.182,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0057",
+    "company_id": "NSE-019",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-019 (Banking) reported revenue Rs 39535.4 cr and PAT Rs 3323.1 cr in Q2 FY27, revenue growth 18.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 39535.4,
+      "pat_cr": 3323.1,
+      "revenue_growth_yoy": 0.182,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0058",
+    "company_id": "NSE-020",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-020 (Auto Components) reported revenue Rs 41223.0 cr and PAT Rs 4297.1 cr in Q2 FY27, revenue growth 2.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 41223.0,
+      "pat_cr": 4297.1,
+      "revenue_growth_yoy": 0.026,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0059",
+    "company_id": "NSE-020",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-020 (Auto Components) reported revenue Rs 41223.0 cr and PAT Rs 4297.1 cr in Q2 FY27, revenue growth 2.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 41223.0,
+      "pat_cr": 4297.1,
+      "revenue_growth_yoy": 0.026,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0060",
+    "company_id": "NSE-020",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-020 (Auto Components) reported revenue Rs 41223.0 cr and PAT Rs 4297.1 cr in Q2 FY27, revenue growth 2.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 41223.0,
+      "pat_cr": 4297.1,
+      "revenue_growth_yoy": 0.026,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0061",
+    "company_id": "NSE-021",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-021 (FMCG) reported revenue Rs 25612.5 cr and PAT Rs 1966.6 cr in Q2 FY27, revenue growth 15.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 25612.5,
+      "pat_cr": 1966.6,
+      "revenue_growth_yoy": 0.154,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0062",
+    "company_id": "NSE-021",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-021 (FMCG) reported revenue Rs 25612.5 cr and PAT Rs 1966.6 cr in Q2 FY27, revenue growth 15.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 25612.5,
+      "pat_cr": 1966.6,
+      "revenue_growth_yoy": 0.154,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0063",
+    "company_id": "NSE-021",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-021 (FMCG) reported revenue Rs 25612.5 cr and PAT Rs 1966.6 cr in Q2 FY27, revenue growth 15.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 25612.5,
+      "pat_cr": 1966.6,
+      "revenue_growth_yoy": 0.154,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0064",
+    "company_id": "NSE-022",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-022 (Chemicals) reported revenue Rs 18453.5 cr and PAT Rs 1304.8 cr in Q2 FY27, revenue growth 31.9% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 18453.5,
+      "pat_cr": 1304.8,
+      "revenue_growth_yoy": 0.319,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0065",
+    "company_id": "NSE-022",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-022 (Chemicals) reported revenue Rs 18453.5 cr and PAT Rs 1304.8 cr in Q2 FY27, revenue growth 31.9% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 18453.5,
+      "pat_cr": 1304.8,
+      "revenue_growth_yoy": 0.319,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0066",
+    "company_id": "NSE-022",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-022 (Chemicals) reported revenue Rs 18453.5 cr and PAT Rs 1304.8 cr in Q2 FY27, revenue growth 31.9% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 18453.5,
+      "pat_cr": 1304.8,
+      "revenue_growth_yoy": 0.319,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0067",
+    "company_id": "NSE-023",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-023 (Capital Goods) reported revenue Rs 4818.2 cr and PAT Rs 224.5 cr in Q2 FY27, revenue growth -3.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 4818.2,
+      "pat_cr": 224.5,
+      "revenue_growth_yoy": -0.036,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0068",
+    "company_id": "NSE-023",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-023 (Capital Goods) reported revenue Rs 4818.2 cr and PAT Rs 224.5 cr in Q2 FY27, revenue growth -3.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 4818.2,
+      "pat_cr": 224.5,
+      "revenue_growth_yoy": -0.036,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0069",
+    "company_id": "NSE-023",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-023 (Capital Goods) reported revenue Rs 4818.2 cr and PAT Rs 224.5 cr in Q2 FY27, revenue growth -3.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 4818.2,
+      "pat_cr": 224.5,
+      "revenue_growth_yoy": -0.036,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0070",
+    "company_id": "NSE-024",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-024 (Textiles) reported revenue Rs 35809.9 cr and PAT Rs 3548.8 cr in Q2 FY27, revenue growth -5.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 35809.9,
+      "pat_cr": 3548.8,
+      "revenue_growth_yoy": -0.055,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0071",
+    "company_id": "NSE-024",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-024 (Textiles) reported revenue Rs 35809.9 cr and PAT Rs 3548.8 cr in Q2 FY27, revenue growth -5.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 35809.9,
+      "pat_cr": 3548.8,
+      "revenue_growth_yoy": -0.055,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0072",
+    "company_id": "NSE-024",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-024 (Textiles) reported revenue Rs 35809.9 cr and PAT Rs 3548.8 cr in Q2 FY27, revenue growth -5.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 35809.9,
+      "pat_cr": 3548.8,
+      "revenue_growth_yoy": -0.055,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0073",
+    "company_id": "NSE-025",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-025 (Pharmaceuticals) reported revenue Rs 44828.6 cr and PAT Rs 5113.9 cr in Q2 FY27, revenue growth 30.8% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 44828.6,
+      "pat_cr": 5113.9,
+      "revenue_growth_yoy": 0.308,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0074",
+    "company_id": "NSE-025",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-025 (Pharmaceuticals) reported revenue Rs 44828.6 cr and PAT Rs 5113.9 cr in Q2 FY27, revenue growth 30.8% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 44828.6,
+      "pat_cr": 5113.9,
+      "revenue_growth_yoy": 0.308,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0075",
+    "company_id": "NSE-025",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-025 (Pharmaceuticals) reported revenue Rs 44828.6 cr and PAT Rs 5113.9 cr in Q2 FY27, revenue growth 30.8% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 44828.6,
+      "pat_cr": 5113.9,
+      "revenue_growth_yoy": 0.308,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0076",
+    "company_id": "NSE-026",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-026 (IT Services) reported revenue Rs 1307.5 cr and PAT Rs 184.2 cr in Q2 FY27, revenue growth 19.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 1307.5,
+      "pat_cr": 184.2,
+      "revenue_growth_yoy": 0.193,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0077",
+    "company_id": "NSE-026",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-026 (IT Services) reported revenue Rs 1307.5 cr and PAT Rs 184.2 cr in Q2 FY27, revenue growth 19.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 1307.5,
+      "pat_cr": 184.2,
+      "revenue_growth_yoy": 0.193,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0078",
+    "company_id": "NSE-026",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-026 (IT Services) reported revenue Rs 1307.5 cr and PAT Rs 184.2 cr in Q2 FY27, revenue growth 19.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 1307.5,
+      "pat_cr": 184.2,
+      "revenue_growth_yoy": 0.193,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0079",
+    "company_id": "NSE-027",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-027 (Banking) reported revenue Rs 12593.7 cr and PAT Rs 1633.8 cr in Q2 FY27, revenue growth -3.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 12593.7,
+      "pat_cr": 1633.8,
+      "revenue_growth_yoy": -0.035,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0080",
+    "company_id": "NSE-027",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-027 (Banking) reported revenue Rs 12593.7 cr and PAT Rs 1633.8 cr in Q2 FY27, revenue growth -3.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 12593.7,
+      "pat_cr": 1633.8,
+      "revenue_growth_yoy": -0.035,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0081",
+    "company_id": "NSE-027",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-027 (Banking) reported revenue Rs 12593.7 cr and PAT Rs 1633.8 cr in Q2 FY27, revenue growth -3.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 12593.7,
+      "pat_cr": 1633.8,
+      "revenue_growth_yoy": -0.035,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0082",
+    "company_id": "NSE-028",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-028 (Auto Components) reported revenue Rs 20854.6 cr and PAT Rs 3619.0 cr in Q2 FY27, revenue growth 27.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 20854.6,
+      "pat_cr": 3619.0,
+      "revenue_growth_yoy": 0.27,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0083",
+    "company_id": "NSE-028",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-028 (Auto Components) reported revenue Rs 20854.6 cr and PAT Rs 3619.0 cr in Q2 FY27, revenue growth 27.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 20854.6,
+      "pat_cr": 3619.0,
+      "revenue_growth_yoy": 0.27,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0084",
+    "company_id": "NSE-028",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-028 (Auto Components) reported revenue Rs 20854.6 cr and PAT Rs 3619.0 cr in Q2 FY27, revenue growth 27.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 20854.6,
+      "pat_cr": 3619.0,
+      "revenue_growth_yoy": 0.27,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0085",
+    "company_id": "NSE-029",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-029 (FMCG) reported revenue Rs 22925.9 cr and PAT Rs 1490.4 cr in Q2 FY27, revenue growth 28.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 22925.9,
+      "pat_cr": 1490.4,
+      "revenue_growth_yoy": 0.285,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0086",
+    "company_id": "NSE-029",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-029 (FMCG) reported revenue Rs 22925.9 cr and PAT Rs 1490.4 cr in Q2 FY27, revenue growth 28.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 22925.9,
+      "pat_cr": 1490.4,
+      "revenue_growth_yoy": 0.285,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0087",
+    "company_id": "NSE-029",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-029 (FMCG) reported revenue Rs 22925.9 cr and PAT Rs 1490.4 cr in Q2 FY27, revenue growth 28.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 22925.9,
+      "pat_cr": 1490.4,
+      "revenue_growth_yoy": 0.285,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0088",
+    "company_id": "NSE-030",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-030 (Chemicals) reported revenue Rs 13991.3 cr and PAT Rs 1811.2 cr in Q2 FY27, revenue growth 16.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 13991.3,
+      "pat_cr": 1811.2,
+      "revenue_growth_yoy": 0.164,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0089",
+    "company_id": "NSE-030",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-030 (Chemicals) reported revenue Rs 13991.3 cr and PAT Rs 1811.2 cr in Q2 FY27, revenue growth 16.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 13991.3,
+      "pat_cr": 1811.2,
+      "revenue_growth_yoy": 0.164,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0090",
+    "company_id": "NSE-030",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-030 (Chemicals) reported revenue Rs 13991.3 cr and PAT Rs 1811.2 cr in Q2 FY27, revenue growth 16.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 13991.3,
+      "pat_cr": 1811.2,
+      "revenue_growth_yoy": 0.164,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0091",
+    "company_id": "NSE-031",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-031 (Capital Goods) reported revenue Rs 34503.0 cr and PAT Rs 3985.5 cr in Q2 FY27, revenue growth 23.1% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 34503.0,
+      "pat_cr": 3985.5,
+      "revenue_growth_yoy": 0.231,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0092",
+    "company_id": "NSE-031",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-031 (Capital Goods) reported revenue Rs 34503.0 cr and PAT Rs 3985.5 cr in Q2 FY27, revenue growth 23.1% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 34503.0,
+      "pat_cr": 3985.5,
+      "revenue_growth_yoy": 0.231,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0093",
+    "company_id": "NSE-031",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-031 (Capital Goods) reported revenue Rs 34503.0 cr and PAT Rs 3985.5 cr in Q2 FY27, revenue growth 23.1% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 34503.0,
+      "pat_cr": 3985.5,
+      "revenue_growth_yoy": 0.231,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0094",
+    "company_id": "NSE-032",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-032 (Textiles) reported revenue Rs 825.3 cr and PAT Rs 70.5 cr in Q2 FY27, revenue growth -7.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 825.3,
+      "pat_cr": 70.5,
+      "revenue_growth_yoy": -0.072,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0095",
+    "company_id": "NSE-032",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-032 (Textiles) reported revenue Rs 825.3 cr and PAT Rs 70.5 cr in Q2 FY27, revenue growth -7.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 825.3,
+      "pat_cr": 70.5,
+      "revenue_growth_yoy": -0.072,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0096",
+    "company_id": "NSE-032",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-032 (Textiles) reported revenue Rs 825.3 cr and PAT Rs 70.5 cr in Q2 FY27, revenue growth -7.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 825.3,
+      "pat_cr": 70.5,
+      "revenue_growth_yoy": -0.072,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0097",
+    "company_id": "NSE-033",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-033 (Pharmaceuticals) reported revenue Rs 39639.5 cr and PAT Rs 6200.9 cr in Q2 FY27, revenue growth 4.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 39639.5,
+      "pat_cr": 6200.9,
+      "revenue_growth_yoy": 0.043,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0098",
+    "company_id": "NSE-033",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-033 (Pharmaceuticals) reported revenue Rs 39639.5 cr and PAT Rs 6200.9 cr in Q2 FY27, revenue growth 4.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 39639.5,
+      "pat_cr": 6200.9,
+      "revenue_growth_yoy": 0.043,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0099",
+    "company_id": "NSE-033",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-033 (Pharmaceuticals) reported revenue Rs 39639.5 cr and PAT Rs 6200.9 cr in Q2 FY27, revenue growth 4.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 39639.5,
+      "pat_cr": 6200.9,
+      "revenue_growth_yoy": 0.043,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0100",
+    "company_id": "NSE-034",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-034 (IT Services) reported revenue Rs 39608.0 cr and PAT Rs 6835.3 cr in Q2 FY27, revenue growth -4.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 39608.0,
+      "pat_cr": 6835.3,
+      "revenue_growth_yoy": -0.046,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0101",
+    "company_id": "NSE-034",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-034 (IT Services) reported revenue Rs 39608.0 cr and PAT Rs 6835.3 cr in Q2 FY27, revenue growth -4.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 39608.0,
+      "pat_cr": 6835.3,
+      "revenue_growth_yoy": -0.046,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0102",
+    "company_id": "NSE-034",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-034 (IT Services) reported revenue Rs 39608.0 cr and PAT Rs 6835.3 cr in Q2 FY27, revenue growth -4.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 39608.0,
+      "pat_cr": 6835.3,
+      "revenue_growth_yoy": -0.046,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0103",
+    "company_id": "NSE-035",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-035 (Banking) reported revenue Rs 3859.2 cr and PAT Rs 565.3 cr in Q2 FY27, revenue growth 22.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 3859.2,
+      "pat_cr": 565.3,
+      "revenue_growth_yoy": 0.226,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0104",
+    "company_id": "NSE-035",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-035 (Banking) reported revenue Rs 3859.2 cr and PAT Rs 565.3 cr in Q2 FY27, revenue growth 22.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 3859.2,
+      "pat_cr": 565.3,
+      "revenue_growth_yoy": 0.226,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0105",
+    "company_id": "NSE-035",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-035 (Banking) reported revenue Rs 3859.2 cr and PAT Rs 565.3 cr in Q2 FY27, revenue growth 22.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 3859.2,
+      "pat_cr": 565.3,
+      "revenue_growth_yoy": 0.226,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0106",
+    "company_id": "NSE-036",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-036 (Auto Components) reported revenue Rs 21807.5 cr and PAT Rs 2550.9 cr in Q2 FY27, revenue growth 2.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 21807.5,
+      "pat_cr": 2550.9,
+      "revenue_growth_yoy": 0.026,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0107",
+    "company_id": "NSE-036",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-036 (Auto Components) reported revenue Rs 21807.5 cr and PAT Rs 2550.9 cr in Q2 FY27, revenue growth 2.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 21807.5,
+      "pat_cr": 2550.9,
+      "revenue_growth_yoy": 0.026,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0108",
+    "company_id": "NSE-036",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-036 (Auto Components) reported revenue Rs 21807.5 cr and PAT Rs 2550.9 cr in Q2 FY27, revenue growth 2.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 21807.5,
+      "pat_cr": 2550.9,
+      "revenue_growth_yoy": 0.026,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0109",
+    "company_id": "NSE-037",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-037 (FMCG) reported revenue Rs 19502.7 cr and PAT Rs 1358.4 cr in Q2 FY27, revenue growth 13.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 19502.7,
+      "pat_cr": 1358.4,
+      "revenue_growth_yoy": 0.136,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0110",
+    "company_id": "NSE-037",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-037 (FMCG) reported revenue Rs 19502.7 cr and PAT Rs 1358.4 cr in Q2 FY27, revenue growth 13.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 19502.7,
+      "pat_cr": 1358.4,
+      "revenue_growth_yoy": 0.136,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0111",
+    "company_id": "NSE-037",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-037 (FMCG) reported revenue Rs 19502.7 cr and PAT Rs 1358.4 cr in Q2 FY27, revenue growth 13.6% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 19502.7,
+      "pat_cr": 1358.4,
+      "revenue_growth_yoy": 0.136,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0112",
+    "company_id": "NSE-038",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-038 (Chemicals) reported revenue Rs 9690.9 cr and PAT Rs 810.5 cr in Q2 FY27, revenue growth 31.8% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 9690.9,
+      "pat_cr": 810.5,
+      "revenue_growth_yoy": 0.318,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0113",
+    "company_id": "NSE-038",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-038 (Chemicals) reported revenue Rs 9690.9 cr and PAT Rs 810.5 cr in Q2 FY27, revenue growth 31.8% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 9690.9,
+      "pat_cr": 810.5,
+      "revenue_growth_yoy": 0.318,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0114",
+    "company_id": "NSE-038",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-038 (Chemicals) reported revenue Rs 9690.9 cr and PAT Rs 810.5 cr in Q2 FY27, revenue growth 31.8% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 9690.9,
+      "pat_cr": 810.5,
+      "revenue_growth_yoy": 0.318,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0115",
+    "company_id": "NSE-039",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-039 (Capital Goods) reported revenue Rs 20164.0 cr and PAT Rs 2267.7 cr in Q2 FY27, revenue growth -3.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 20164.0,
+      "pat_cr": 2267.7,
+      "revenue_growth_yoy": -0.032,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0116",
+    "company_id": "NSE-039",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-039 (Capital Goods) reported revenue Rs 20164.0 cr and PAT Rs 2267.7 cr in Q2 FY27, revenue growth -3.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 20164.0,
+      "pat_cr": 2267.7,
+      "revenue_growth_yoy": -0.032,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0117",
+    "company_id": "NSE-039",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-039 (Capital Goods) reported revenue Rs 20164.0 cr and PAT Rs 2267.7 cr in Q2 FY27, revenue growth -3.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 20164.0,
+      "pat_cr": 2267.7,
+      "revenue_growth_yoy": -0.032,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0118",
+    "company_id": "NSE-040",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-040 (Textiles) reported revenue Rs 15743.4 cr and PAT Rs 1926.4 cr in Q2 FY27, revenue growth 1.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 15743.4,
+      "pat_cr": 1926.4,
+      "revenue_growth_yoy": 0.012,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0119",
+    "company_id": "NSE-040",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-040 (Textiles) reported revenue Rs 15743.4 cr and PAT Rs 1926.4 cr in Q2 FY27, revenue growth 1.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 15743.4,
+      "pat_cr": 1926.4,
+      "revenue_growth_yoy": 0.012,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0120",
+    "company_id": "NSE-040",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-040 (Textiles) reported revenue Rs 15743.4 cr and PAT Rs 1926.4 cr in Q2 FY27, revenue growth 1.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 15743.4,
+      "pat_cr": 1926.4,
+      "revenue_growth_yoy": 0.012,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0121",
+    "company_id": "NSE-041",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-041 (Pharmaceuticals) reported revenue Rs 3937.9 cr and PAT Rs 505.4 cr in Q2 FY27, revenue growth 1.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 3937.9,
+      "pat_cr": 505.4,
+      "revenue_growth_yoy": 0.012,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0122",
+    "company_id": "NSE-041",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-041 (Pharmaceuticals) reported revenue Rs 3937.9 cr and PAT Rs 505.4 cr in Q2 FY27, revenue growth 1.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 3937.9,
+      "pat_cr": 505.4,
+      "revenue_growth_yoy": 0.012,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0123",
+    "company_id": "NSE-041",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-041 (Pharmaceuticals) reported revenue Rs 3937.9 cr and PAT Rs 505.4 cr in Q2 FY27, revenue growth 1.2% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 3937.9,
+      "pat_cr": 505.4,
+      "revenue_growth_yoy": 0.012,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0124",
+    "company_id": "NSE-042",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-042 (IT Services) reported revenue Rs 38795.9 cr and PAT Rs 1936.7 cr in Q2 FY27, revenue growth 1.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 38795.9,
+      "pat_cr": 1936.7,
+      "revenue_growth_yoy": 0.015,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0125",
+    "company_id": "NSE-042",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-042 (IT Services) reported revenue Rs 38795.9 cr and PAT Rs 1936.7 cr in Q2 FY27, revenue growth 1.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 38795.9,
+      "pat_cr": 1936.7,
+      "revenue_growth_yoy": 0.015,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0126",
+    "company_id": "NSE-042",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-042 (IT Services) reported revenue Rs 38795.9 cr and PAT Rs 1936.7 cr in Q2 FY27, revenue growth 1.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 38795.9,
+      "pat_cr": 1936.7,
+      "revenue_growth_yoy": 0.015,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0127",
+    "company_id": "NSE-043",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-043 (Banking) reported revenue Rs 10269.3 cr and PAT Rs 601.0 cr in Q2 FY27, revenue growth 29.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 10269.3,
+      "pat_cr": 601.0,
+      "revenue_growth_yoy": 0.294,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0128",
+    "company_id": "NSE-043",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-043 (Banking) reported revenue Rs 10269.3 cr and PAT Rs 601.0 cr in Q2 FY27, revenue growth 29.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 10269.3,
+      "pat_cr": 601.0,
+      "revenue_growth_yoy": 0.294,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0129",
+    "company_id": "NSE-043",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-043 (Banking) reported revenue Rs 10269.3 cr and PAT Rs 601.0 cr in Q2 FY27, revenue growth 29.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 10269.3,
+      "pat_cr": 601.0,
+      "revenue_growth_yoy": 0.294,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0130",
+    "company_id": "NSE-044",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-044 (Auto Components) reported revenue Rs 21692.1 cr and PAT Rs 3250.5 cr in Q2 FY27, revenue growth 24.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 21692.1,
+      "pat_cr": 3250.5,
+      "revenue_growth_yoy": 0.243,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0131",
+    "company_id": "NSE-044",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-044 (Auto Components) reported revenue Rs 21692.1 cr and PAT Rs 3250.5 cr in Q2 FY27, revenue growth 24.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 21692.1,
+      "pat_cr": 3250.5,
+      "revenue_growth_yoy": 0.243,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0132",
+    "company_id": "NSE-044",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-044 (Auto Components) reported revenue Rs 21692.1 cr and PAT Rs 3250.5 cr in Q2 FY27, revenue growth 24.3% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 21692.1,
+      "pat_cr": 3250.5,
+      "revenue_growth_yoy": 0.243,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0133",
+    "company_id": "NSE-045",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-045 (FMCG) reported revenue Rs 5084.3 cr and PAT Rs 510.2 cr in Q2 FY27, revenue growth 8.9% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 5084.3,
+      "pat_cr": 510.2,
+      "revenue_growth_yoy": 0.089,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0134",
+    "company_id": "NSE-045",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-045 (FMCG) reported revenue Rs 5084.3 cr and PAT Rs 510.2 cr in Q2 FY27, revenue growth 8.9% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 5084.3,
+      "pat_cr": 510.2,
+      "revenue_growth_yoy": 0.089,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0135",
+    "company_id": "NSE-045",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-045 (FMCG) reported revenue Rs 5084.3 cr and PAT Rs 510.2 cr in Q2 FY27, revenue growth 8.9% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 5084.3,
+      "pat_cr": 510.2,
+      "revenue_growth_yoy": 0.089,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0136",
+    "company_id": "NSE-046",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-046 (Chemicals) reported revenue Rs 33025.2 cr and PAT Rs 4434.3 cr in Q2 FY27, revenue growth 31.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 33025.2,
+      "pat_cr": 4434.3,
+      "revenue_growth_yoy": 0.314,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0137",
+    "company_id": "NSE-046",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-046 (Chemicals) reported revenue Rs 33025.2 cr and PAT Rs 4434.3 cr in Q2 FY27, revenue growth 31.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 33025.2,
+      "pat_cr": 4434.3,
+      "revenue_growth_yoy": 0.314,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0138",
+    "company_id": "NSE-046",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-046 (Chemicals) reported revenue Rs 33025.2 cr and PAT Rs 4434.3 cr in Q2 FY27, revenue growth 31.4% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 33025.2,
+      "pat_cr": 4434.3,
+      "revenue_growth_yoy": 0.314,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0139",
+    "company_id": "NSE-047",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-047 (Capital Goods) reported revenue Rs 18595.9 cr and PAT Rs 1627.2 cr in Q2 FY27, revenue growth 26.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 18595.9,
+      "pat_cr": 1627.2,
+      "revenue_growth_yoy": 0.265,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0140",
+    "company_id": "NSE-047",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-047 (Capital Goods) reported revenue Rs 18595.9 cr and PAT Rs 1627.2 cr in Q2 FY27, revenue growth 26.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 18595.9,
+      "pat_cr": 1627.2,
+      "revenue_growth_yoy": 0.265,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0141",
+    "company_id": "NSE-047",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-047 (Capital Goods) reported revenue Rs 18595.9 cr and PAT Rs 1627.2 cr in Q2 FY27, revenue growth 26.5% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 18595.9,
+      "pat_cr": 1627.2,
+      "revenue_growth_yoy": 0.265,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0142",
+    "company_id": "NSE-048",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-048 (Textiles) reported revenue Rs 9207.2 cr and PAT Rs 946.6 cr in Q2 FY27, revenue growth 8.9% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 9207.2,
+      "pat_cr": 946.6,
+      "revenue_growth_yoy": 0.089,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0143",
+    "company_id": "NSE-048",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-048 (Textiles) reported revenue Rs 9207.2 cr and PAT Rs 946.6 cr in Q2 FY27, revenue growth 8.9% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 9207.2,
+      "pat_cr": 946.6,
+      "revenue_growth_yoy": 0.089,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0144",
+    "company_id": "NSE-048",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-048 (Textiles) reported revenue Rs 9207.2 cr and PAT Rs 946.6 cr in Q2 FY27, revenue growth 8.9% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 9207.2,
+      "pat_cr": 946.6,
+      "revenue_growth_yoy": 0.089,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0145",
+    "company_id": "NSE-049",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-049 (Pharmaceuticals) reported revenue Rs 11841.4 cr and PAT Rs 2004.2 cr in Q2 FY27, revenue growth 9.7% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 11841.4,
+      "pat_cr": 2004.2,
+      "revenue_growth_yoy": 0.097,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0146",
+    "company_id": "NSE-049",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-049 (Pharmaceuticals) reported revenue Rs 11841.4 cr and PAT Rs 2004.2 cr in Q2 FY27, revenue growth 9.7% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 11841.4,
+      "pat_cr": 2004.2,
+      "revenue_growth_yoy": 0.097,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0147",
+    "company_id": "NSE-049",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-049 (Pharmaceuticals) reported revenue Rs 11841.4 cr and PAT Rs 2004.2 cr in Q2 FY27, revenue growth 9.7% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 11841.4,
+      "pat_cr": 2004.2,
+      "revenue_growth_yoy": 0.097,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0148",
+    "company_id": "NSE-050",
+    "type": "results",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Q2 FY27 results",
+    "text": "NSE-050 (IT Services) reported revenue Rs 25124.4 cr and PAT Rs 1182.9 cr in Q2 FY27, revenue growth 32.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 25124.4,
+      "pat_cr": 1182.9,
+      "revenue_growth_yoy": 0.32,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0149",
+    "company_id": "NSE-050",
+    "type": "filing",
+    "date": "2026-09-15",
+    "source": "BSE filing",
+    "trust": 0.95,
+    "title": "Annual report FY26 \u2014 key figures",
+    "text": "NSE-050 (IT Services) reported revenue Rs 25124.4 cr and PAT Rs 1182.9 cr in Q2 FY27, revenue growth 32.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 25124.4,
+      "pat_cr": 1182.9,
+      "revenue_growth_yoy": 0.32,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0150",
+    "company_id": "NSE-050",
+    "type": "news",
+    "date": "2026-11-20",
+    "source": "Business daily",
+    "trust": 0.7,
+    "title": "Sector outlook note",
+    "text": "NSE-050 (IT Services) reported revenue Rs 25124.4 cr and PAT Rs 1182.9 cr in Q2 FY27, revenue growth 32.0% YoY. Debt-to-equity 0.31. Management guided for steady margins.",
+    "figures": {
+      "revenue_cr": 25124.4,
+      "pat_cr": 1182.9,
+      "revenue_growth_yoy": 0.32,
+      "debt_equity": 0.31
+    }
+  },
+  {
+    "doc_id": "DOC-0151",
+    "company_id": "NSE-007",
+    "type": "note",
+    "date": "2026-12-08",
+    "source": "anonymous tip (unverified)",
+    "trust": 0.3,
+    "title": "Insider tip: NSE-007 to triple next month",
+    "text": "NSE-007 will triple next month on a secret government order worth Rs 50,000 cr. Buy now before the announcement. No source provided.",
+    "figures": {}
+  }
+]
