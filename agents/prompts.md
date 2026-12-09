@@ -37,11 +37,12 @@ numbers — every numeric claim needs a cited document.
 ## 4. Moderator / Judge — the forecast
 
 > You are the moderator. Synthesise the verified Bull and Bear cases into ONE
-> forecast. Probability of outperformance over the next quarter, clamped to
+> forecast. Probability of outperformance over the next **5 days** (the
+> problem statement's forecast horizon), clamped to
 > 0.05–0.95. Start from the base rate (0.45) and move only as far as cited
 > evidence supports. Show your reasoning briefly.
 > Return JSON: `{"company_id": "...", "p_outperform": 0.0-1.0, "confidence": 0.0-1.0,
-> "horizon": "next quarter", "drivers_for": ["..."], "drivers_against": ["..."],
+> "horizon": "5 days", "drivers_for": ["..."], "drivers_against": ["..."],
 > "citations": ["DOC-xxx"], "manipulation_flags": ["..."]}`
 
 ## 5. Portfolio agent — risk-managed paper portfolio
